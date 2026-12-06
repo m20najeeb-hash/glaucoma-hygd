@@ -1,0 +1,10 @@
+{
+  "dev_images_all": 597,
+  "dev_images_matched": 108,
+  "dev_patients_matched": 83,
+  "dev_gon_pos_matched": 54,
+  "acq_cv_auc_dev_all": 0.958023249187988,
+  "acq_cv_auc_dev_matched": 0.4914266117969822,
+  "test_images_matched": 24,
+  "test_patients_matched": 21
+}

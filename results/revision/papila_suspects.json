@@ -1,0 +1,156 @@
+{
+  "n_eyes": 488,
+  "eyes_by_diagnosis": {
+    "healthy_0": 333,
+    "glaucoma_1": 87,
+    "suspect_2": 68
+  },
+  "all_eyes": {
+    "A_glaucoma_plus_suspect_vs_healthy": {
+      "ensemble_no_adaptation": {
+        "n_eyes": 488,
+        "n_pos": 155,
+        "auc": 0.5706286932093384,
+        "auc_cluster_ci": [
+          0.4993297747185519,
+          0.6457058793352497
+        ],
+        "sensitivity": 0.9483870967741935,
+        "specificity": 0.0,
+        "accuracy": 0.3012295081967213,
+        "mcc": -0.18922592743306407
+      },
+      "expert_cdr": {
+        "n_eyes": 488,
+        "n_pos": 155,
+        "auc": 0.7492008137169428,
+        "auc_cluster_ci": [
+          0.681109551819323,
+          0.8115620960416448
+        ]
+      }
+    },
+    "B_glaucoma_vs_healthy": {
+      "ensemble_no_adaptation": {
+        "n_eyes": 420,
+        "n_pos": 87,
+        "auc": 0.5604570087328709,
+        "auc_cluster_ci": [
+          0.46373820188112025,
+          0.6651452454867274
+        ],
+        "sensitivity": 0.9195402298850575,
+        "specificity": 0.0,
+        "accuracy": 0.19047619047619047,
+        "mcc": -0.2547044218104037
+      },
+      "expert_cdr": {
+        "n_eyes": 420,
+        "n_pos": 87,
+        "auc": 0.8081184632908771,
+        "auc_cluster_ci": [
+          0.7229839570225121,
+          0.8781508682073145
+        ]
+      }
+    },
+    "C_suspect_vs_healthy": {
+      "ensemble_no_adaptation": {
+        "n_eyes": 401,
+        "n_pos": 68,
+        "auc": 0.5836424659954073,
+        "auc_cluster_ci": [
+          0.48089415176762473,
+          0.6813035625440357
+        ],
+        "sensitivity": 0.9852941176470589,
+        "specificity": 0.0,
+        "accuracy": 0.16708229426433915,
+        "mcc": -0.11064649591750987
+      },
+      "expert_cdr": {
+        "n_eyes": 401,
+        "n_pos": 68,
+        "auc": 0.6738208797032326,
+        "auc_cluster_ci": [
+          0.5687677514915023,
+          0.7708256600579084
+        ]
+      }
+    }
+  },
+  "fixed_eval_set": {
+    "A_glaucoma_plus_suspect_vs_healthy": {
+      "ensemble_no_adaptation": {
+        "n_eyes": 196,
+        "n_pos": 64,
+        "auc": 0.5620265151515151,
+        "auc_cluster_ci": [
+          0.4410833534341052,
+          0.6846230142835101
+        ],
+        "sensitivity": 0.9375,
+        "specificity": 0.0,
+        "accuracy": 0.30612244897959184,
+        "mcc": -0.2072890493972125
+      },
+      "expert_cdr": {
+        "n_eyes": 196,
+        "n_pos": 64,
+        "auc": 0.8171164772727272,
+        "auc_cluster_ci": [
+          0.7122124414411499,
+          0.9026622513708203
+        ]
+      }
+    },
+    "B_glaucoma_vs_healthy": {
+      "ensemble_no_adaptation": {
+        "n_eyes": 168,
+        "n_pos": 36,
+        "auc": 0.5008417508417508,
+        "auc_cluster_ci": [
+          0.3302870261647024,
+          0.6755480706000598
+        ],
+        "sensitivity": 0.8888888888888888,
+        "specificity": 0.0,
+        "accuracy": 0.19047619047619047,
+        "mcc": -0.29904998630487023
+      },
+      "expert_cdr": {
+        "n_eyes": 168,
+        "n_pos": 36,
+        "auc": 0.8566919191919192,
+        "auc_cluster_ci": [
+          0.7175452808684745,
+          0.966553803509192
+        ]
+      }
+    },
+    "C_suspect_vs_healthy": {
+      "ensemble_no_adaptation": {
+        "n_eyes": 160,
+        "n_pos": 28,
+        "auc": 0.6406926406926406,
+        "auc_cluster_ci": [
+          0.5062345679012346,
+          0.7676910528644105
+        ],
+        "sensitivity": 1.0,
+        "specificity": 0.0,
+        "accuracy": 0.175,
+        "mcc": 0.0
+      },
+      "expert_cdr": {
+        "n_eyes": 160,
+        "n_pos": 28,
+        "auc": 0.7662337662337663,
+        "auc_cluster_ci": [
+          0.6199448514676885,
+          0.8931377683839935
+        ]
+      }
+    }
+  }
+}

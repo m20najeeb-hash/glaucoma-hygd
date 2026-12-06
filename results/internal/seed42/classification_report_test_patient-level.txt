@@ -1,0 +1,16 @@
+Test patient-level (threshold=0.4694)
+
+AUC: 0.9768 (95% CI 0.9172-1.0000)
+Accuracy: 0.9828 (95% CI 0.9483-1.0000)
+Sensitivity: 1.0000 (Wilson 95% CI 0.9059-1.0000)
+Specificity: 0.9524 (Wilson 95% CI 0.7733-0.9915)
+MCC: 0.9630
+
+              precision    recall  f1-score   support
+
+        GON-     1.0000    0.9524    0.9756        21
+        GON+     0.9737    1.0000    0.9867        37
+
+    accuracy                         0.9828        58
+   macro avg     0.9868    0.9762    0.9811        58
+weighted avg     0.9832    0.9828    0.9827        58

@@ -1,0 +1,46 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261118203405
+Username: DESKTOP-4QLRUID\legion
+RunAs User: DESKTOP-4QLRUID\legion
+Configuration Name: 
+Machine: DESKTOP-4QLRUID (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -noexit -command try { . "c:\Users\legion\AppData\Local\Programs\Microsoft VS Code\69047191fc\resources\app\out\vs\workbench\contrib\terminal\common\scripts\shellIntegration.ps1" } catch {}
+Process ID: 14668
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is results\revision\step27_log.txt
+(venv)
+]633;D;0]633;A]633;P;Cwd=E:\x5cpd_project\x5cglaucoma-hygdPS E:\pd_project\glaucoma-hygd> ]633;B
+PS>python scripts/27_matched_control.py
+  acq_cv_auc matched 0.558 ± 0.062 | random 0.946 ± 0.030 | delta -0.388 (95% CI -0.429 to -0.348), Mann-Whitney p 0.0002
+
+Saved -> E:\pd_project\glaucoma-hygd\results\revision\matched_control
+(venv)
+]633;D;0]633;A]633;P;Cwd=E:\x5cpd_project\x5cglaucoma-hygdPS E:\pd_project\glaucoma-hygd> ]633;B
+PS>Stop-Transcrip
+Stop-Transcrip : The term 'Stop-Transcrip' is not recognized as the name of a cmdlet, function, script file, or 
+operable program. Check the spelling of the name, or if a path was included, verify that the path is correct and try 
+again.
+At line:1 char:1
++ Stop-Transcrip
++ ~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Stop-Transcrip:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+Stop-Transcrip : The term 'Stop-Transcrip' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spelling of the
+name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:1
++ Stop-Transcrip
++ ~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Stop-Transcrip:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+
+(venv)
+]633;D;1]633;A]633;P;Cwd=E:\x5cpd_project\x5cglaucoma-hygdPS E:\pd_project\glaucoma-hygd> ]633;B

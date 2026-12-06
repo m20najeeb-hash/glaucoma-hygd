@@ -1,0 +1,16 @@
+Dev (OOF) patient-level (threshold=0.4694)
+
+AUC: 0.9750 (95% CI 0.9520-0.9916)
+Accuracy: 0.9478 (95% CI 0.9174-0.9739)
+Sensitivity: 0.9530 (Wilson 95% CI 0.9062-0.9771)
+Specificity: 0.9383 (Wilson 95% CI 0.8635-0.9733)
+MCC: 0.8865
+
+              precision    recall  f1-score   support
+
+        GON-     0.9157    0.9383    0.9268        81
+        GON+     0.9660    0.9530    0.9595       149
+
+    accuracy                         0.9478       230
+   macro avg     0.9408    0.9456    0.9431       230
+weighted avg     0.9483    0.9478    0.9480       230

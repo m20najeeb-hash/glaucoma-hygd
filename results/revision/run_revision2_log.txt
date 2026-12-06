@@ -1,0 +1,93 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261117011618
+Username: DESKTOP-4QLRUID\legion
+RunAs User: DESKTOP-4QLRUID\legion
+Configuration Name: 
+Machine: DESKTOP-4QLRUID (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -noexit -command try { . "c:\Users\legion\AppData\Local\Programs\Microsoft VS Code\c4453f8ea4\resources\app\out\vs\workbench\contrib\terminal\common\scripts\shellIntegration.ps1" } catch {}
+Process ID: 1844
+PSVersion: 5.1.26100.9711
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9711
+BuildVersion: 10.0.26100.9711
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+
+=== 21 acquisition model on ORIGA / PAPILA (CPU, ~10 min) ===
+
+
+=== 26a optic-disc localisation check (CPU, ~5 min) ===
+
+
+=== 24 DINOv2 / ViT-L probes (~20 min) ===
+
+PS>TerminatingError(): "Failed: 24 DINOv2 / ViT-L probes (~20 min)"
+**********************
+Windows PowerShell transcript end
+End time: 20261117012530
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261117020805
+Username: DESKTOP-4QLRUID\legion
+RunAs User: DESKTOP-4QLRUID\legion
+Configuration Name: 
+Machine: DESKTOP-4QLRUID (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -noexit -command try { . "c:\Users\legion\AppData\Local\Programs\Microsoft VS Code\69047191fc\resources\app\out\vs\workbench\contrib\terminal\common\scripts\shellIntegration.ps1" } catch {}
+Process ID: 8644
+PSVersion: 5.1.26100.9711
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9711
+BuildVersion: 10.0.26100.9711
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+
+=== 21 acquisition model on ORIGA / PAPILA (CPU, ~10 min) ===
+
+
+=== 26a optic-disc localisation check (CPU, ~5 min) ===
+
+
+=== 24 DINOv2 / ViT-L probes (~20 min) ===
+
+
+=== 25 RETFound partial fine-tuning (~2 h) ===
+
+PS>TerminatingError(): "Failed: 25 RETFound partial fine-tuning (~2 h)"
+**********************
+Windows PowerShell transcript end
+End time: 20261117023725
+**********************
+**********************
+Windows PowerShell transcript start
+Start time: 20261118145830
+Username: DESKTOP-4QLRUID\legion
+RunAs User: DESKTOP-4QLRUID\legion
+Configuration Name: 
+Machine: DESKTOP-4QLRUID (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -noexit -command try { . "c:\Users\legion\AppData\Local\Programs\Microsoft VS Code\69047191fc\resources\app\out\vs\workbench\contrib\terminal\common\scripts\shellIntegration.ps1" } catch {}
+Process ID: 17952
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is results\revision\run_revision2_log.txt
+
+
+
+**********************
+Windows PowerShell transcript end
+End time: 20261118190609
+**********************

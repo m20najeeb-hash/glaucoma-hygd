@@ -1,0 +1,211 @@
+{
+  "per_seed": {
+    "42": [
+      {
+        "run": "efficientnet_b3_fold0",
+        "best_epoch": 1,
+        "epochs_run": 9,
+        "val_auc": 0.9968652037617555
+      },
+      {
+        "run": "efficientnet_b3_fold1",
+        "best_epoch": 7,
+        "epochs_run": 15,
+        "val_auc": 0.9683948863636364
+      },
+      {
+        "run": "efficientnet_b3_fold2",
+        "best_epoch": 2,
+        "epochs_run": 10,
+        "val_auc": 0.9498922413793104
+      },
+      {
+        "run": "efficientnet_b3_fold3",
+        "best_epoch": 2,
+        "epochs_run": 10,
+        "val_auc": 0.9554597701149425
+      },
+      {
+        "run": "efficientnet_b3_fold4",
+        "best_epoch": 8,
+        "epochs_run": 16,
+        "val_auc": 0.9366020114942528
+      },
+      {
+        "run": "resnet50_fold0",
+        "best_epoch": 12,
+        "epochs_run": 20,
+        "val_auc": 0.998606757227447
+      },
+      {
+        "run": "resnet50_fold1",
+        "best_epoch": 14,
+        "epochs_run": 22,
+        "val_auc": 0.9408735795454545
+      },
+      {
+        "run": "resnet50_fold2",
+        "best_epoch": 16,
+        "epochs_run": 24,
+        "val_auc": 0.9102011494252873
+      },
+      {
+        "run": "resnet50_fold3",
+        "best_epoch": 12,
+        "epochs_run": 20,
+        "val_auc": 0.953125
+      },
+      {
+        "run": "resnet50_fold4",
+        "best_epoch": 18,
+        "epochs_run": 26,
+        "val_auc": 0.925646551724138
+      }
+    ],
+    "123": [
+      {
+        "run": "efficientnet_b3_fold0",
+        "best_epoch": 1,
+        "epochs_run": null,
+        "val_auc": 0.9059561128526645
+      },
+      {
+        "run": "efficientnet_b3_fold1",
+        "best_epoch": 15,
+        "epochs_run": null,
+        "val_auc": 0.9596946022727273
+      },
+      {
+        "run": "efficientnet_b3_fold2",
+        "best_epoch": 12,
+        "epochs_run": null,
+        "val_auc": 0.9698275862068966
+      },
+      {
+        "run": "efficientnet_b3_fold3",
+        "best_epoch": 2,
+        "epochs_run": null,
+        "val_auc": 0.9672587948450018
+      },
+      {
+        "run": "efficientnet_b3_fold4",
+        "best_epoch": 10,
+        "epochs_run": null,
+        "val_auc": 0.9624640804597702
+      },
+      {
+        "run": "resnet50_fold0",
+        "best_epoch": 12,
+        "epochs_run": null,
+        "val_auc": 0.9306861720654825
+      },
+      {
+        "run": "resnet50_fold1",
+        "best_epoch": 6,
+        "epochs_run": null,
+        "val_auc": 0.9527698863636365
+      },
+      {
+        "run": "resnet50_fold2",
+        "best_epoch": 16,
+        "epochs_run": null,
+        "val_auc": 0.9348060344827587
+      },
+      {
+        "run": "resnet50_fold3",
+        "best_epoch": 15,
+        "epochs_run": null,
+        "val_auc": 0.9672587948450018
+      },
+      {
+        "run": "resnet50_fold4",
+        "best_epoch": 8,
+        "epochs_run": null,
+        "val_auc": 0.9823994252873564
+      }
+    ],
+    "2024": [
+      {
+        "run": "efficientnet_b3_fold0",
+        "best_epoch": 20,
+        "epochs_run": null,
+        "val_auc": 0.9926470588235294
+      },
+      {
+        "run": "efficientnet_b3_fold1",
+        "best_epoch": 2,
+        "epochs_run": null,
+        "val_auc": 0.9793526785714286
+      },
+      {
+        "run": "efficientnet_b3_fold2",
+        "best_epoch": 21,
+        "epochs_run": null,
+        "val_auc": 0.9518229166666667
+      },
+      {
+        "run": "efficientnet_b3_fold3",
+        "best_epoch": 12,
+        "epochs_run": null,
+        "val_auc": 0.9947916666666667
+      },
+      {
+        "run": "efficientnet_b3_fold4",
+        "best_epoch": 27,
+        "epochs_run": null,
+        "val_auc": 0.9891840607210626
+      },
+      {
+        "run": "resnet50_fold0",
+        "best_epoch": 12,
+        "epochs_run": null,
+        "val_auc": 0.9794117647058824
+      },
+      {
+        "run": "resnet50_fold1",
+        "best_epoch": 12,
+        "epochs_run": null,
+        "val_auc": 0.9929315476190476
+      },
+      {
+        "run": "resnet50_fold2",
+        "best_epoch": 7,
+        "epochs_run": null,
+        "val_auc": 0.9092261904761905
+      },
+      {
+        "run": "resnet50_fold3",
+        "best_epoch": 14,
+        "epochs_run": null,
+        "val_auc": 0.9892113095238095
+      },
+      {
+        "run": "resnet50_fold4",
+        "best_epoch": 20,
+        "epochs_run": null,
+        "val_auc": 0.9776091081593928
+      }
+    ]
+  },
+  "parameters": {
+    "resnet50": {
+      "total": 23510081,
+      "trainable": 22065153,
+      "trainable_fraction": 0.9385400671312022
+    },
+    "efficientnet_b3": {
+      "total": 10697769,
+      "trainable": 9895375,
+      "trainable_fraction": 0.924994267496335
+    }
+  },
+  "software": {
+    "python": "3.12.4",
+    "torch": "2.7.1+cu118",
+    "cuda": "11.8",
+    "gpu": "NVIDIA GeForce GTX 1050 Ti",
+    "timm": "1.0.28",
+    "albumentations": "2.0.8",
+    "scikit-learn": "1.8.0"
+  }
+}

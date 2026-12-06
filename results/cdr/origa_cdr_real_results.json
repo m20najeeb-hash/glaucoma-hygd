@@ -1,0 +1,18 @@
+{
+  "calibrate_A_test_B": {
+    "auc": 0.8227231121281465,
+    "accuracy": 0.7446153846153846,
+    "mcc": 0.42918133022843347,
+    "sensitivity": 0.6842105263157895,
+    "specificity": 0.7695652173913043
+  },
+  "calibrate_B_test_A": {
+    "auc": 0.8278973689932594,
+    "accuracy": 0.7384615384615385,
+    "mcc": 0.4201983950373201,
+    "sensitivity": 0.7534246575342466,
+    "specificity": 0.7341269841269841
+  },
+  "pooled_auc_all_origa": 0.8276773364947639,
+  "mask_failure_count": 0
+}

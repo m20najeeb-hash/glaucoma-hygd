@@ -1,0 +1,78 @@
+{
+  "summary": [
+    {
+      "encoder": "hygd_r50",
+      "fraction": 0.2,
+      "mean": 0.7144649621212121,
+      "std": 0.04504988131372344
+    },
+    {
+      "encoder": "hygd_r50",
+      "fraction": 0.35,
+      "mean": 0.7417140151515151,
+      "std": 0.07354973142551235
+    },
+    {
+      "encoder": "hygd_r50",
+      "fraction": 0.5,
+      "mean": 0.7650804924242424,
+      "std": 0.028717719679299498
+    },
+    {
+      "encoder": "imagenet_r50",
+      "fraction": 0.2,
+      "mean": 0.692376893939394,
+      "std": 0.03421618118112166
+    },
+    {
+      "encoder": "imagenet_r50",
+      "fraction": 0.35,
+      "mean": 0.6909801136363637,
+      "std": 0.020584273898992565
+    },
+    {
+      "encoder": "imagenet_r50",
+      "fraction": 0.5,
+      "mean": 0.713186553030303,
+      "std": 0.01280134173840616
+    },
+    {
+      "encoder": "retfound",
+      "fraction": 0.2,
+      "mean": 0.7564393939393939,
+      "std": 0.06819140434307368
+    },
+    {
+      "encoder": "retfound",
+      "fraction": 0.35,
+      "mean": 0.7509943181818182,
+      "std": 0.07501124031274245
+    },
+    {
+      "encoder": "retfound",
+      "fraction": 0.5,
+      "mean": 0.8380208333333334,
+      "std": 0.01715517023135033
+    }
+  ],
+  "paired": {
+    "retfound_minus_imagenet_r50": {
+      "mean_delta_auc": 0.08297032828282826,
+      "n_higher": 13,
+      "n": 15,
+      "wilcoxon_p": 0.00115966796875
+    },
+    "retfound_minus_hygd_r50": {
+      "mean_delta_auc": 0.04139835858585859,
+      "n_higher": 12,
+      "n": 15,
+      "wilcoxon_p": 0.041259765625
+    },
+    "hygd_r50_minus_imagenet_r50": {
+      "mean_delta_auc": 0.04157196969696967,
+      "n_higher": 11,
+      "n": 15,
+      "wilcoxon_p": 0.01507568359375
+    }
+  }
+}

@@ -1,0 +1,58 @@
+device=cuda
+PAPILA: 488 eyes, 244 patients, GON+ eyes 155
+ORIGA: 650 images, glaucoma 168
+
+========================================================================
+PART 1: Zero-label BatchNorm adaptation (AdaBN), full 10-model ensemble
+========================================================================
+
+PAPILA (N=488, GON+ 155):
+  zero-shot : AUC 0.5721 | sens 0.955 spec 0.000 balAcc 0.477 MCC -0.177 | Brier 0.312 ECE 0.323
+  AdaBN     : AUC 0.5243 | sens 0.923 spec 0.018 balAcc 0.470 MCC -0.147 | Brier 0.284 ECE 0.271
+  DeLong p (zero-shot vs AdaBN) = 0.0100
+  sanity: zero-shot AUC should be ~0.571
+
+ORIGA (N=650, GON+ 168):
+  zero-shot : AUC 0.5622 | sens 0.946 spec 0.046 balAcc 0.496 MCC -0.016 | Brier 0.314 ECE 0.350
+  AdaBN     : AUC 0.5484 | sens 0.940 spec 0.091 balAcc 0.516 MCC +0.050 | Brier 0.287 ECE 0.308
+  DeLong p (zero-shot vs AdaBN) = 0.3732
+  sanity: zero-shot AUC should be ~0.564
+
+========================================================================
+PART 2: Repeated few-shot adaptation on PAPILA, fixed evaluation set
+========================================================================
+Fixed eval set: 98 patients, 196 eyes (GON+ eyes 64); pool: 146 patients
+Zero-shot on fixed eval set (resnet50_fold0): AUC 0.5702 | sens 0.984 spec 0.008 balAcc 0.496 MCC -0.038 | Brier 0.311 ECE 0.309
+AdaBN on the (unlabelled) eval set itself:      AUC 0.5066 | sens 0.906 spec 0.023 balAcc 0.464 MCC -0.159 | Brier 0.273 ECE 0.231
+
+Mean ± SD over repeats (fixed eval set; metrics per eye):
+fraction mode                               AUC   bal.acc@0.4341   spec@0.4341           ECE
+     20% zero_shot              0.570 ± 0.000   0.496 ± 0.000  0.008 ± 0.000  0.309 ± 0.000
+     20% bn_only                0.508 ± 0.002   0.475 ± 0.006  0.041 ± 0.007  0.228 ± 0.004
+     20% head_only              0.669 ± 0.048   0.618 ± 0.048  0.398 ± 0.181  0.167 ± 0.034
+     20% block_head_bnfrozen    0.674 ± 0.016   0.616 ± 0.024  0.602 ± 0.043  0.130 ± 0.026
+     20% block_head_bntrain     0.620 ± 0.014   0.576 ± 0.012  0.389 ± 0.049  0.162 ± 0.008
+     35% zero_shot              0.570 ± 0.000   0.496 ± 0.000  0.008 ± 0.000  0.309 ± 0.000
+     35% bn_only                0.504 ± 0.003   0.471 ± 0.006  0.033 ± 0.009  0.229 ± 0.006
+     35% head_only              0.718 ± 0.064   0.650 ± 0.048  0.506 ± 0.035  0.149 ± 0.016
+     35% block_head_bnfrozen    0.752 ± 0.028   0.679 ± 0.026  0.602 ± 0.092  0.163 ± 0.047
+     35% block_head_bntrain     0.673 ± 0.023   0.616 ± 0.022  0.470 ± 0.066  0.147 ± 0.016
+     50% zero_shot              0.570 ± 0.000   0.496 ± 0.000  0.008 ± 0.000  0.309 ± 0.000
+     50% bn_only                0.503 ± 0.002   0.472 ± 0.000  0.038 ± 0.000  0.227 ± 0.003
+     50% head_only              0.749 ± 0.019   0.687 ± 0.009  0.577 ± 0.053  0.142 ± 0.018
+     50% block_head_bnfrozen    0.782 ± 0.016   0.715 ± 0.019  0.698 ± 0.087  0.127 ± 0.034
+     50% block_head_bntrain     0.708 ± 0.018   0.646 ± 0.015  0.517 ± 0.048  0.146 ± 0.015
+
+Threshold re-selection on the calibration set (zero_shot / bn_only; mean ± SD):
+     20% zero_shot  sens95-thr: sens 0.978 spec 0.005 balAcc 0.491 ± 0.003 | Youden-thr: sens 0.397 spec 0.671 balAcc 0.534 ± 0.027
+     20% bn_only    sens95-thr: sens 0.953 spec 0.017 balAcc 0.485 ± 0.004 | Youden-thr: sens 0.412 spec 0.627 balAcc 0.520 ± 0.018
+     35% zero_shot  sens95-thr: sens 0.944 spec 0.044 balAcc 0.494 ± 0.003 | Youden-thr: sens 0.659 spec 0.479 balAcc 0.569 ± 0.013
+     35% bn_only    sens95-thr: sens 0.947 spec 0.018 balAcc 0.483 ± 0.008 | Youden-thr: sens 0.325 spec 0.721 balAcc 0.523 ± 0.008
+     50% zero_shot  sens95-thr: sens 0.984 spec 0.008 balAcc 0.496 ± 0.000 | Youden-thr: sens 0.656 spec 0.483 balAcc 0.570 ± 0.006
+     50% bn_only    sens95-thr: sens 0.941 spec 0.021 balAcc 0.481 ± 0.008 | Youden-thr: sens 0.272 spec 0.777 balAcc 0.525 ± 0.010
+
+Paired comparison of AUC against block_head_bntrain (same calibration draws; Wilcoxon signed-rank):
+  zero_shot              mean ΔAUC -0.0970 (n=15), p=0.0001
+  bn_only                mean ΔAUC -0.1624 (n=15), p=0.0001
+  head_only              mean ΔAUC +0.0446 (n=15), p=0.0009
+  block_head_bnfrozen    mean ΔAUC +0.0687 (n=15), p=0.0001

@@ -1,0 +1,94 @@
+{
+  "n_eyes": 488,
+  "n_patients": 244,
+  "contours_dir": "E:\\pd_project\\PapilaData\\ExpertsSegmentations\\Contours",
+  "inter_expert": {
+    "pearson_r": 0.9535324324485738,
+    "mean_abs_diff": 0.03638389933116448,
+    "cdr_mean": 0.3640650036855588,
+    "cdr_sd": 0.15368433615038904
+  },
+  "all_eyes": {
+    "cdr": {
+      "auc": 0.7492008137169428,
+      "auc_cluster_ci": [
+        0.681109551819323,
+        0.8115620960416448
+      ]
+    },
+    "cdr_exp1": {
+      "auc": 0.7484839678388066,
+      "auc_cluster_ci": [
+        0.6828789547286893,
+        0.8093053584904253
+      ]
+    },
+    "cdr_exp2": {
+      "auc": 0.7427685750266395,
+      "auc_cluster_ci": [
+        0.6735296422015343,
+        0.8061812018710237
+      ]
+    },
+    "prob": {
+      "auc": 0.5706286932093384,
+      "auc_cluster_ci": [
+        0.4993297747185519,
+        0.6457058793352497
+      ]
+    },
+    "cdr_vs_ensemble": {
+      "delta_auc": 0.17857212050760451,
+      "cluster_bootstrap_ci": [
+        0.08847428233627312,
+        0.26681448120697726
+      ],
+      "cluster_bootstrap_p": 0.0,
+      "delong_p_eyes_independent": 1.1339122355908735e-06
+    }
+  },
+  "per_patient": {
+    "n": 244,
+    "auc_cdr_max_eye": 0.7780807392259335,
+    "auc_ensemble": 0.5737332424448989
+  },
+  "fixed_eval_set": {
+    "n_patients": 98,
+    "n_eyes": 196,
+    "n_gon_pos_eyes": 64,
+    "auc_cdr": 0.8171164772727272,
+    "auc_cdr_cluster_ci": [
+      0.7122124414411499,
+      0.9026622513708203
+    ],
+    "auc_ensemble_zero_shot": 0.5620265151515151,
+    "threshold_sens95_from_pool": 0.14130975460288636,
+    "at_sens95_threshold": {
+      "auc": 0.8171164772727272,
+      "accuracy": 0.37755102040816324,
+      "sensitivity": 1.0,
+      "specificity": 0.07575757575757576,
+      "balanced_accuracy": 0.5378787878787878,
+      "mcc": 0.1614531598988276,
+      "tn": 10,
+      "fp": 122,
+      "fn": 0,
+      "tp": 64,
+      "threshold": 0.14130975460288636
+    },
+    "threshold_youden_from_pool": 0.4901982203932822,
+    "at_youden_threshold": {
+      "auc": 0.8171164772727272,
+      "accuracy": 0.8367346938775511,
+      "sensitivity": 0.625,
+      "specificity": 0.9393939393939394,
+      "balanced_accuracy": 0.7821969696969697,
+      "mcc": 0.6154713163949571,
+      "tn": 124,
+      "fp": 8,
+      "fn": 24,
+      "tp": 40,
+      "threshold": 0.4901982203932822
+    }
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "matched_subset": {
+    "dev_images_all": 597,
+    "dev_images_matched": 108,
+    "dev_patients_matched": 83,
+    "dev_gon_pos_matched": 54,
+    "acq_cv_auc_dev_all": 0.958023249187988,
+    "acq_cv_auc_dev_matched": 0.4914266117969822,
+    "test_images_matched": 24,
+    "test_patients_matched": 21
+  },
+  "baseline": {
+    "threshold": 0.39522212743759155,
+    "oof_auc": 0.9479172602427488,
+    "hygd_test": {
+      "auc": 0.975093984962406,
+      "auc_ci": [
+        0.9376527342373258,
+        0.9997173965740143
+      ],
+      "sensitivity": 0.9910714285714286,
+      "specificity": 0.8421052631578947,
+      "balanced_accuracy": 0.9165883458646616,
+      "n": 150
+    },
+    "hygd_test_patient_auc": 0.9781209781209782,
+    "hygd_test_matched": {
+      "auc": 0.9722222222222222,
+      "auc_ci": [
+        0.8928013392857143,
+        1.0
+      ],
+      "sensitivity": 1.0,
+      "specificity": 0.8333333333333334,
+      "balanced_accuracy": 0.9166666666666667,
+      "n": 24
+    },
+    "origa": {
+      "auc": 0.5737996443390634,
+      "auc_ci": [
+        0.5210871884380541,
+        0.6252310315412685
+      ],
+      "sensitivity": 0.9523809523809523,
+      "specificity": 0.029045643153526972,
+      "balanced_accuracy": 0.49071329776723965,
+      "n": 650
+    },
+    "papila": {
+      "auc": 0.5662307468759081,
+      "auc_ci": [
+        0.4985173842449828,
+        0.6383633156755838
+      ],
+      "sensitivity": 0.9548387096774194,
+      "specificity": 0.0,
+      "balanced_accuracy": 0.4774193548387097,
+      "n": 488
+    }
+  },
+  "disc_crop": {
+    "threshold": 0.49962884187698364,
+    "oof_auc": 0.9351814918228959,
+    "hygd_test": {
+      "auc": 0.9558270676691729,
+      "auc_ci": [
+        0.9115331196581197,
+        0.9878750043635327
+      ],
+      "sensitivity": 0.9821428571428571,
+      "specificity": 0.7368421052631579,
+      "balanced_accuracy": 0.8594924812030075,
+      "n": 150,
+      "delong_p_vs_baseline": 0.31813257539966977,
+      "baseline_auc": 0.975093984962406
+    },
+    "hygd_test_patient_auc": 0.9742599742599742,
+    "hygd_test_matched": {
+      "auc": 0.9375,
+      "auc_ci": [
+        0.7971946022727272,
+        1.0
+      ],
+      "sensitivity": 1.0,
+      "specificity": 0.75,
+      "balanced_accuracy": 0.875,
+      "n": 24,
+      "delong_p_vs_baseline": 0.561079929585683,
+      "baseline_auc": 0.9722222222222222
+    },
+    "origa": {
+      "auc": 0.6071799051570835,
+      "auc_ci": [
+        0.5540467009538703,
+        0.6588018266762761
+      ],
+      "sensitivity": 0.7797619047619048,
+      "specificity": 0.3029045643153527,
+      "balanced_accuracy": 0.5413332345386287,
+      "n": 650,
+      "delong_p_vs_baseline": 0.23592952759584973,
+      "baseline_auc": 0.5737996443390634
+    },
+    "papila": {
+      "auc": 0.6085052794730214,
+      "auc_ci": [
+        0.543022131433287,
+        0.6778420017483489
+      ],
+      "sensitivity": 0.22580645161290322,
+      "specificity": 0.8558558558558559,
+      "balanced_accuracy": 0.5408311537343795,
+      "n": 488,
+      "delong_p_vs_baseline": 0.23540676484089595,
+      "baseline_auc": 0.5662307468759081
+    }
+  },
+  "matched": {
+    "threshold": 0.4834408760070801,
+    "oof_auc": 0.7775086899538435,
+    "hygd_test": {
+      "auc": 0.9085996240601504,
+      "auc_ci": [
+        0.8207026988956503,
+        0.9672257874983229
+      ],
+      "sensitivity": 1.0,
+      "specificity": 0.15789473684210525,
+      "balanced_accuracy": 0.5789473684210527,
+      "n": 150,
+      "delong_p_vs_baseline": 0.027858669940930256,
+      "baseline_auc": 0.975093984962406
+    },
+    "hygd_test_patient_auc": 0.9021879021879022,
+    "hygd_test_matched": {
+      "auc": 0.8263888888888888,
+      "auc_ci": [
+        0.626984126984127,
+        0.975
+      ],
+      "sensitivity": 1.0,
+      "specificity": 0.08333333333333333,
+      "balanced_accuracy": 0.5416666666666666,
+      "n": 24,
+      "delong_p_vs_baseline": 0.12580836328652045,
+      "baseline_auc": 0.9722222222222222
+    },
+    "origa": {
+      "auc": 0.6786455245998814,
+      "auc_ci": [
+        0.6318581710540142,
+        0.7256749300018531
+      ],
+      "sensitivity": 1.0,
+      "specificity": 0.002074688796680498,
+      "balanced_accuracy": 0.5010373443983402,
+      "n": 650,
+      "delong_p_vs_baseline": 1.9157489947983203e-06,
+      "baseline_auc": 0.5737996443390634
+    },
+    "papila": {
+      "auc": 0.5997868836578514,
+      "auc_ci": [
+        0.5319003328505533,
+        0.6646773612379934
+      ],
+      "sensitivity": 1.0,
+      "specificity": 0.0,
+      "balanced_accuracy": 0.5,
+      "n": 488,
+      "delong_p_vs_baseline": 0.18295852848475058,
+      "baseline_auc": 0.5662307468759081
+    }
+  },
+  "res512": {
+    "threshold": 0.4249838888645172,
+    "oof_auc": 0.9461792694740441,
+    "hygd_test": {
+      "auc": 0.9664003759398496,
+      "auc_ci": [
+        0.9190126564928478,
+        0.9985718570420405
+      ],
+      "sensitivity": 1.0,
+      "specificity": 0.7894736842105263,
+      "balanced_accuracy": 0.8947368421052632,
+      "n": 150,
+      "delong_p_vs_baseline": 0.1109220255563689,
+      "baseline_auc": 0.975093984962406
+    },
+    "hygd_test_patient_auc": 0.9678249678249679,
+    "hygd_test_matched": {
+      "auc": 0.9722222222222222,
+      "auc_ci": [
+        0.8928013392857143,
+        1.0
+      ],
+      "sensitivity": 1.0,
+      "specificity": 0.8333333333333334,
+      "balanced_accuracy": 0.9166666666666667,
+      "n": 24,
+      "delong_p_vs_baseline": 1.0,
+      "baseline_auc": 0.9722222222222222
+    },
+    "origa": {
+      "auc": 0.5636237897648685,
+      "auc_ci": [
+        0.5102999007788089,
+        0.6130728638412987
+      ],
+      "sensitivity": 0.9345238095238095,
+      "specificity": 0.03941908713692946,
+      "balanced_accuracy": 0.4869714483303695,
+      "n": 650,
+      "delong_p_vs_baseline": 0.35485778527445744,
+      "baseline_auc": 0.5737996443390634
+    },
+    "papila": {
+      "auc": 0.551855080887339,
+      "auc_ci": [
+        0.48066609059364634,
+        0.6258395009527674
+      ],
+      "sensitivity": 0.9354838709677419,
+      "specificity": 0.003003003003003003,
+      "balanced_accuracy": 0.46924343698537246,
+      "n": 488,
+      "delong_p_vs_baseline": 0.2794834219106471,
+      "baseline_auc": 0.5662307468759081
+    }
+  }
+}

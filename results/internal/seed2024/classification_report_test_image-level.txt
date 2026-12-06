@@ -1,0 +1,16 @@
+Test image-level (threshold=0.4765)
+
+AUC: 0.8988 (95% CI 0.8220-0.9577)
+Accuracy: 0.8976 (95% CI 0.8494-0.9398)
+Sensitivity: 0.9444 (Wilson 95% CI 0.8898-0.9728)
+Specificity: 0.7500 (Wilson 95% CI 0.5981-0.8581)
+MCC: 0.7136
+
+              precision    recall  f1-score   support
+
+        GON-     0.8108    0.7500    0.7792        40
+        GON+     0.9225    0.9444    0.9333       126
+
+    accuracy                         0.8976       166
+   macro avg     0.8666    0.8472    0.8563       166
+weighted avg     0.8956    0.8976    0.8962       166

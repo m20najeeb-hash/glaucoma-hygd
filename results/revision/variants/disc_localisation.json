@@ -1,0 +1,12 @@
+{
+  "origa": {
+    "n": 650,
+    "centre_inside_disc": 0.9984615384615385,
+    "disc_fully_in_crop": 0.9984615384615385
+  },
+  "papila": {
+    "n": 488,
+    "centre_inside_disc": 0.9631147540983607,
+    "disc_fully_in_crop": 0.9385245901639344
+  }
+}

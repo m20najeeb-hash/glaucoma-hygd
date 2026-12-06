@@ -1,0 +1,101 @@
+{
+  "configs": [
+    {
+      "configuration": "Single ResNet50 (fold 0)",
+      "key": "single_resnet50",
+      "n_models": 1,
+      "auc": 0.9703947368421053,
+      "accuracy_at_0.5": 0.9133333333333333
+    },
+    {
+      "configuration": "Single EfficientNet-B3 (fold 0)",
+      "key": "single_effb3",
+      "n_models": 1,
+      "auc": 0.9598214285714286,
+      "accuracy_at_0.5": 0.94
+    },
+    {
+      "configuration": "ResNet50 ensemble (5 folds)",
+      "key": "resnet50_ens",
+      "n_models": 5,
+      "auc": 0.975093984962406,
+      "accuracy_at_0.5": 0.9133333333333333
+    },
+    {
+      "configuration": "EfficientNet-B3 ensemble (5 folds)",
+      "key": "effb3_ens",
+      "n_models": 5,
+      "auc": 0.9729793233082706,
+      "accuracy_at_0.5": 0.9466666666666667
+    },
+    {
+      "configuration": "Full ensemble (10 models)",
+      "key": "ensemble",
+      "n_models": 10,
+      "auc": 0.9755639097744361,
+      "accuracy_at_0.5": 0.9466666666666667
+    }
+  ],
+  "tests": [
+    {
+      "a": "single_resnet50",
+      "b": "ensemble",
+      "auc_a": 0.9703947368421053,
+      "auc_b": 0.975563909774436,
+      "delong_p": 0.206567682382233,
+      "cluster_diff_ci": [
+        -0.018544179250399577,
+        0.0033678622964337054
+      ],
+      "cluster_p": 0.299
+    },
+    {
+      "a": "single_effb3",
+      "b": "ensemble",
+      "auc_a": 0.9598214285714284,
+      "auc_b": 0.975563909774436,
+      "delong_p": 0.16676716369197586,
+      "cluster_diff_ci": [
+        -0.044418980201128624,
+        0.0019752931922197036
+      ],
+      "cluster_p": 0.088
+    },
+    {
+      "a": "resnet50_ens",
+      "b": "effb3_ens",
+      "auc_a": 0.9750939849624061,
+      "auc_b": 0.9729793233082704,
+      "delong_p": 0.7419359015653832,
+      "cluster_diff_ci": [
+        -0.012524737167594276,
+        0.01924188071635891
+      ],
+      "cluster_p": 0.752
+    },
+    {
+      "a": "resnet50_ens",
+      "b": "ensemble",
+      "auc_a": 0.9750939849624061,
+      "auc_b": 0.975563909774436,
+      "delong_p": 0.8909390609212016,
+      "cluster_diff_ci": [
+        -0.00793359258898275,
+        0.00824443413729124
+      ],
+      "cluster_p": 0.964
+    },
+    {
+      "a": "effb3_ens",
+      "b": "ensemble",
+      "auc_a": 0.9729793233082704,
+      "auc_b": 0.975563909774436,
+      "delong_p": 0.456969161592945,
+      "cluster_diff_ci": [
+        -0.011989025315638285,
+        0.005610578025842848
+      ],
+      "cluster_p": 0.545
+    }
+  ]
+}

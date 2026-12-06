@@ -1,0 +1,10 @@
+CDR Dev patient-level (threshold=0.1186)
+
+              precision    recall  f1-score   support
+
+        GON-     0.3663    0.9136    0.5230        81
+        GON+     0.7500    0.1409    0.2373       149
+
+    accuracy                         0.4130       230
+   macro avg     0.5582    0.5273    0.3801       230
+weighted avg     0.6149    0.4130    0.3379       230

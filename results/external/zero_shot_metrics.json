@@ -1,0 +1,116 @@
+{
+  "threshold": 0.4341089129447937,
+  "n_models": 10,
+  "papila_per_eye": {
+    "auc": 0.5706286932093384,
+    "accuracy": 0.3012295081967213,
+    "mcc": -0.18922592743306407,
+    "sensitivity": 0.9483870967741935,
+    "specificity": 0.0,
+    "sensitivity_wilson_ci": [
+      0.9014673986545562,
+      0.9736182212334329
+    ],
+    "specificity_wilson_ci": [
+      0.0,
+      0.01140476710715066
+    ],
+    "auc_bootstrap_ci": [
+      0.5109716847581373,
+      0.6265060826230241
+    ],
+    "accuracy_bootstrap_ci": [
+      0.26229508196721313,
+      0.3422131147540984
+    ],
+    "confusion_matrix": {
+      "tn": 0,
+      "fp": 333,
+      "fn": 8,
+      "tp": 147
+    },
+    "classification_report": {
+      "GON-": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 333.0
+      },
+      "GON+": {
+        "precision": 0.30625,
+        "recall": 0.9483870967741935,
+        "f1-score": 0.462992125984252,
+        "support": 155.0
+      },
+      "accuracy": 0.3012295081967213,
+      "macro avg": {
+        "precision": 0.153125,
+        "recall": 0.47419354838709676,
+        "f1-score": 0.231496062992126,
+        "support": 488.0
+      },
+      "weighted avg": {
+        "precision": 0.0972720286885246,
+        "recall": 0.3012295081967213,
+        "f1-score": 0.1470569252613915,
+        "support": 488.0
+      }
+    }
+  },
+  "origa": {
+    "auc": 0.5638954752025291,
+    "accuracy": 0.2784615384615385,
+    "mcc": -0.01628660999240327,
+    "sensitivity": 0.9464285714285714,
+    "specificity": 0.04564315352697095,
+    "sensitivity_wilson_ci": [
+      0.9013335040253374,
+      0.9715633963759625
+    ],
+    "specificity_wilson_ci": [
+      0.030332376870018385,
+      0.06813922375043076
+    ],
+    "auc_bootstrap_ci": [
+      0.510248143470771,
+      0.6117270468812692
+    ],
+    "accuracy_bootstrap_ci": [
+      0.24307692307692308,
+      0.3153846153846154
+    ],
+    "confusion_matrix": {
+      "tn": 22,
+      "fp": 460,
+      "fn": 9,
+      "tp": 159
+    },
+    "classification_report": {
+      "GON-": {
+        "precision": 0.7096774193548387,
+        "recall": 0.04564315352697095,
+        "f1-score": 0.08576998050682261,
+        "support": 482.0
+      },
+      "GON+": {
+        "precision": 0.2568659127625202,
+        "recall": 0.9464285714285714,
+        "f1-score": 0.4040660736975858,
+        "support": 168.0
+      },
+      "accuracy": 0.2784615384615385,
+      "macro avg": {
+        "precision": 0.48327166605867944,
+        "recall": 0.49603586247777115,
+        "f1-score": 0.2449180271022042,
+        "support": 650.0
+      },
+      "weighted avg": {
+        "precision": 0.592643060727901,
+        "recall": 0.2784615384615385,
+        "f1-score": 0.16803727843920446,
+        "support": 650.0
+      }
+    }
+  }
+}

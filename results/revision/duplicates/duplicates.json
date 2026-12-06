@@ -1,0 +1,214 @@
+{
+  "n_images": 747,
+  "hash_max": 2,
+  "corr_min": 0.999,
+  "corr_keep": 0.99,
+  "n_pairs_listed": 126,
+  "thumb_corr_all_pairs_percentiles": {
+    "50": 0.8645093441009521,
+    "99": 0.9776298403739929,
+    "99.9": 0.988113522529602
+  },
+  "closest_cross_patient_pairs": [
+    {
+      "image_a": "81_0.jpg",
+      "image_b": "110_2.jpg",
+      "label_a": "GON+",
+      "label_b": "GON+",
+      "thumb_corr": 1.0000001192092896,
+      "dhash_dist": 0
+    },
+    {
+      "image_a": "239_0.jpg",
+      "image_b": "257_0.jpg",
+      "label_a": "GON-",
+      "label_b": "GON-",
+      "thumb_corr": 1.0,
+      "dhash_dist": 0
+    },
+    {
+      "image_a": "187_0.jpg",
+      "image_b": "197_0.jpg",
+      "label_a": "GON-",
+      "label_b": "GON-",
+      "thumb_corr": 0.9999994039535522,
+      "dhash_dist": 0
+    },
+    {
+      "image_a": "81_1.jpg",
+      "image_b": "110_1.jpg",
+      "label_a": "GON+",
+      "label_b": "GON+",
+      "thumb_corr": 0.9999994039535522,
+      "dhash_dist": 0
+    },
+    {
+      "image_a": "65_5.jpg",
+      "image_b": "110_0.jpg",
+      "label_a": "GON+",
+      "label_b": "GON+",
+      "thumb_corr": 0.9999992847442627,
+      "dhash_dist": 0
+    },
+    {
+      "image_a": "81_2.jpg",
+      "image_b": "180_2.jpg",
+      "label_a": "GON+",
+      "label_b": "GON+",
+      "thumb_corr": 0.9999992847442627,
+      "dhash_dist": 0
+    },
+    {
+      "image_a": "224_1.jpg",
+      "image_b": "260_0.jpg",
+      "label_a": "GON-",
+      "label_b": "GON-",
+      "thumb_corr": 0.995145320892334,
+      "dhash_dist": 6
+    },
+    {
+      "image_a": "54_2.jpg",
+      "image_b": "150_5.jpg",
+      "label_a": "GON+",
+      "label_b": "GON+",
+      "thumb_corr": 0.9950088858604431,
+      "dhash_dist": 1
+    },
+    {
+      "image_a": "17_5.jpg",
+      "image_b": "153_3.jpg",
+      "label_a": "GON+",
+      "label_b": "GON+",
+      "thumb_corr": 0.9950084686279297,
+      "dhash_dist": 3
+    },
+    {
+      "image_a": "62_2.jpg",
+      "image_b": "174_0.jpg",
+      "label_a": "GON+",
+      "label_b": "GON+",
+      "thumb_corr": 0.9948344826698303,
+      "dhash_dist": 4
+    },
+    {
+      "image_a": "39_1.jpg",
+      "image_b": "153_1.jpg",
+      "label_a": "GON+",
+      "label_b": "GON+",
+      "thumb_corr": 0.9947102069854736,
+      "dhash_dist": 1
+    },
+    {
+      "image_a": "24_0.jpg",
+      "image_b": "145_1.jpg",
+      "label_a": "GON+",
+      "label_b": "GON+",
+      "thumb_corr": 0.9947084188461304,
+      "dhash_dist": 1
+    }
+  ],
+  "n_exact_file_pairs": 10,
+  "n_exact_pixel_pairs": 10,
+  "n_near_duplicate_pairs": 10,
+  "n_near_duplicate_same_patient": 4,
+  "n_near_duplicate_cross_patient": 6,
+  "n_cross_patient_label_conflict": 0,
+  "n_images_in_cross_patient_pairs": 12,
+  "per_seed": {
+    "42": {
+      "near_duplicate_pairs_crossing_dev_test": 0,
+      "of_which_cross_patient": 0,
+      "near_duplicate_pairs_crossing_folds": 6
+    },
+    "123": {
+      "near_duplicate_pairs_crossing_dev_test": 2,
+      "of_which_cross_patient": 2,
+      "near_duplicate_pairs_crossing_folds": 4,
+      "test_images_removed": 2,
+      "image_level_all": {
+        "auc": 0.9708011583011584,
+        "accuracy": 0.9194630872483222,
+        "sensitivity": 0.9017857142857143,
+        "specificity": 0.972972972972973,
+        "balanced_accuracy": 0.9373793436293436,
+        "mcc": 0.8132969107926508,
+        "tn": 36,
+        "fp": 1,
+        "fn": 11,
+        "tp": 101,
+        "threshold": 0.4700452536344528
+      },
+      "image_level_without_duplicates": {
+        "auc": 0.9699699699699699,
+        "accuracy": 0.9183673469387755,
+        "sensitivity": 0.9009009009009009,
+        "specificity": 0.9722222222222222,
+        "balanced_accuracy": 0.9365615615615616,
+        "mcc": 0.8097456561628983,
+        "tn": 35,
+        "fp": 1,
+        "fn": 11,
+        "tp": 100,
+        "threshold": 0.4700452536344528
+      },
+      "patient_level_without_duplicates": {
+        "auc": 0.995945945945946,
+        "accuracy": 0.9473684210526315,
+        "sensitivity": 0.9459459459459459,
+        "specificity": 0.95,
+        "balanced_accuracy": 0.9479729729729729,
+        "mcc": 0.8864143349643965,
+        "tn": 19,
+        "fp": 1,
+        "fn": 2,
+        "tp": 35,
+        "threshold": 0.4655117988586426
+      }
+    },
+    "2024": {
+      "near_duplicate_pairs_crossing_dev_test": 3,
+      "of_which_cross_patient": 3,
+      "near_duplicate_pairs_crossing_folds": 3,
+      "test_images_removed": 3,
+      "image_level_all": {
+        "auc": 0.8988095238095238,
+        "accuracy": 0.8975903614457831,
+        "sensitivity": 0.9444444444444444,
+        "specificity": 0.75,
+        "balanced_accuracy": 0.8472222222222222,
+        "mcc": 0.7136036437637852,
+        "tn": 30,
+        "fp": 10,
+        "fn": 7,
+        "tp": 119,
+        "threshold": 0.47646208107471466
+      },
+      "image_level_without_duplicates": {
+        "auc": 0.8995934959349593,
+        "accuracy": 0.8957055214723927,
+        "sensitivity": 0.943089430894309,
+        "specificity": 0.75,
+        "balanced_accuracy": 0.8465447154471545,
+        "mcc": 0.7120093438556783,
+        "tn": 30,
+        "fp": 10,
+        "fn": 7,
+        "tp": 116,
+        "threshold": 0.47646208107471466
+      },
+      "patient_level_without_duplicates": {
+        "auc": 0.933862433862434,
+        "accuracy": 0.8771929824561403,
+        "sensitivity": 0.9166666666666666,
+        "specificity": 0.8095238095238095,
+        "balanced_accuracy": 0.8630952380952381,
+        "mcc": 0.7339992004456315,
+        "tn": 17,
+        "fp": 4,
+        "fn": 3,
+        "tp": 33,
+        "threshold": 0.47137708961963654
+      }
+    }
+  }
+}

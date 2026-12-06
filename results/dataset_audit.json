@@ -1,0 +1,95 @@
+{
+  "hygd": {
+    "n_images": 747,
+    "n_patients": 288,
+    "n_gon_pos": 548,
+    "n_gon_neg": 199,
+    "images_per_patient_mean": 2.59375,
+    "images_per_patient_min": 1,
+    "images_per_patient_max": 14,
+    "quality_min": 2.04,
+    "quality_max": 7.69,
+    "quality_mean": 5.9043105756358765,
+    "quality_sd": 1.007188851857603
+  },
+  "splits": {
+    "42": {
+      "test_images": 150,
+      "test_patients": 58,
+      "test_gon_neg_images": 38,
+      "test_gon_neg_patients": 21,
+      "dev_images": 597,
+      "dev_patients": 230,
+      "max_images_one_test_patient": 8
+    },
+    "123": {
+      "test_images": 149,
+      "test_patients": 58,
+      "test_gon_neg_images": 37,
+      "test_gon_neg_patients": 21,
+      "dev_images": 598,
+      "dev_patients": 230,
+      "max_images_one_test_patient": 8
+    },
+    "2024": {
+      "test_images": 166,
+      "test_patients": 58,
+      "test_gon_neg_images": 40,
+      "test_gon_neg_patients": 21,
+      "dev_images": 581,
+      "dev_patients": 230,
+      "max_images_one_test_patient": 14
+    }
+  },
+  "width_vs_label": {
+    "buckets": [
+      {
+        "bucket": "1850-1899 px",
+        "n": 489,
+        "gon_pos_pct": 60.940695296523515
+      },
+      {
+        "bucket": "1900-1949 px",
+        "n": 237,
+        "gon_pos_pct": 96.62447257383965
+      },
+      {
+        "bucket": ">= 1950 px",
+        "n": 21,
+        "gon_pos_pct": 100.0
+      }
+    ],
+    "auc_width_alone": 0.7087903018743351,
+    "width_min": 1873,
+    "width_max": 1960
+  },
+  "ensemble_by_width_test": [
+    {
+      "bucket": 1850,
+      "n": 90,
+      "gon_pos_pct": 60.0,
+      "majority_baseline_acc": 0.6,
+      "acc_calibrated_thr": 0.9444444444444444,
+      "acc_0.5": 0.9333333333333333,
+      "auc": 0.9665637860082303
+    },
+    {
+      "bucket": 1900,
+      "n": 57,
+      "gon_pos_pct": 96.49122807017544,
+      "majority_baseline_acc": 0.9649122807017544,
+      "acc_calibrated_thr": 0.9824561403508771,
+      "acc_0.5": 0.9649122807017544,
+      "auc": 1.0
+    },
+    {
+      "bucket": 1950,
+      "n": 3,
+      "gon_pos_pct": 100.0,
+      "majority_baseline_acc": 1.0,
+      "acc_calibrated_thr": 1.0,
+      "acc_0.5": 1.0,
+      "auc": null
+    }
+  ]
+}

@@ -1,0 +1,3420 @@
+{
+ "note": "Values as printed in the manuscript (Tables 1-9 and text). Edit only if the manuscript changes. Table 7 values are those of the released-code run; few-shot fine-tuning on GPU is not bit-for-bit deterministic, so its trained modes use a tolerance of 0.02.",
+ "checks": [
+  {
+   "section": "Table 1",
+   "name": "image threshold (OOF-calibrated)",
+   "file": "internal/seed42/metrics.json",
+   "key": [
+    "calibrated_image_threshold"
+   ],
+   "expected": 0.4341,
+   "tol": 0.0005
+  },
+  {
+   "section": "Table 1",
+   "name": "patient threshold (OOF-calibrated)",
+   "file": "internal/seed42/metrics.json",
+   "key": [
+    "calibrated_patient_threshold"
+   ],
+   "expected": 0.4694,
+   "tol": 0.0005
+  },
+  {
+   "section": "Table 1",
+   "name": "test images",
+   "file": "internal/seed42/metrics.json",
+   "key": [
+    "n_test_images"
+   ],
+   "expected": 150,
+   "tol": 0
+  },
+  {
+   "section": "Table 1",
+   "name": "test patients",
+   "file": "internal/seed42/metrics.json",
+   "key": [
+    "n_test_patients"
+   ],
+   "expected": 58,
+   "tol": 0
+  },
+  {
+   "section": "Table 1",
+   "name": "image dev OOF auc",
+   "file": "internal/seed42/metrics.json",
+   "key": [
+    "oof_dev_image_level",
+    "auc"
+   ],
+   "expected": 0.954,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 1",
+   "name": "image dev OOF accuracy",
+   "file": "internal/seed42/metrics.json",
+   "key": [
+    "oof_dev_image_level",
+    "accuracy"
+   ],
+   "expected": 0.925,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 1",
+   "name": "image dev OOF sensitivity",
+   "file": "internal/seed42/metrics.json",
+   "key": [
+    "oof_dev_image_level",
+    "sensitivity"
+   ],
+   "expected": 0.952,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 1",
+   "name": "image dev OOF specificity",
+   "file": "internal/seed42/metrics.json",
+   "key": [
+    "oof_dev_image_level",
+    "specificity"
+   ],
+   "expected": 0.851,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 1",
+   "name": "image dev OOF mcc",
+   "file": "internal/seed42/metrics.json",
+   "key": [
+    "oof_dev_image_level",
+    "mcc"
+   ],
+   "expected": 0.808,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 1",
+   "name": "image dev OOF AUC CI low",
+   "file": "internal/seed42/metrics.json",
+   "key": [
+    "oof_dev_image_level",
+    "auc_bootstrap_ci",
+    0
+   ],
+   "expected": 0.931,
+   "tol": 0.002
+  },
+  {
+   "section": "Table 1",
+   "name": "image dev OOF AUC CI high",
+   "file": "internal/seed42/metrics.json",
+   "key": [
+    "oof_dev_image_level",
+    "auc_bootstrap_ci",
+    1
+   ],
+   "expected": 0.972,
+   "tol": 0.002
+  },
+  {
+   "section": "Table 1",
+   "name": "patient dev OOF auc",
+   "file": "internal/seed42/metrics.json",
+   "key": [
+    "oof_dev_patient_level",
+    "auc"
+   ],
+   "expected": 0.975,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 1",
+   "name": "patient dev OOF accuracy",
+   "file": "internal/seed42/metrics.json",
+   "key": [
+    "oof_dev_patient_level",
+    "accuracy"
+   ],
+   "expected": 0.948,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 1",
+   "name": "patient dev OOF sensitivity",
+   "file": "internal/seed42/metrics.json",
+   "key": [
+    "oof_dev_patient_level",
+    "sensitivity"
+   ],
+   "expected": 0.953,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 1",
+   "name": "patient dev OOF specificity",
+   "file": "internal/seed42/metrics.json",
+   "key": [
+    "oof_dev_patient_level",
+    "specificity"
+   ],
+   "expected": 0.938,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 1",
+   "name": "patient dev OOF mcc",
+   "file": "internal/seed42/metrics.json",
+   "key": [
+    "oof_dev_patient_level",
+    "mcc"
+   ],
+   "expected": 0.887,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 1",
+   "name": "patient dev OOF AUC CI low",
+   "file": "internal/seed42/metrics.json",
+   "key": [
+    "oof_dev_patient_level",
+    "auc_bootstrap_ci",
+    0
+   ],
+   "expected": 0.952,
+   "tol": 0.002
+  },
+  {
+   "section": "Table 1",
+   "name": "patient dev OOF AUC CI high",
+   "file": "internal/seed42/metrics.json",
+   "key": [
+    "oof_dev_patient_level",
+    "auc_bootstrap_ci",
+    1
+   ],
+   "expected": 0.992,
+   "tol": 0.002
+  },
+  {
+   "section": "Table 1",
+   "name": "image test auc",
+   "file": "internal/seed42/metrics.json",
+   "key": [
+    "test_image_level",
+    "auc"
+   ],
+   "expected": 0.976,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 1",
+   "name": "image test accuracy",
+   "file": "internal/seed42/metrics.json",
+   "key": [
+    "test_image_level",
+    "accuracy"
+   ],
+   "expected": 0.96,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 1",
+   "name": "image test sensitivity",
+   "file": "internal/seed42/metrics.json",
+   "key": [
+    "test_image_level",
+    "sensitivity"
+   ],
+   "expected": 0.991,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 1",
+   "name": "image test specificity",
+   "file": "internal/seed42/metrics.json",
+   "key": [
+    "test_image_level",
+    "specificity"
+   ],
+   "expected": 0.868,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 1",
+   "name": "image test mcc",
+   "file": "internal/seed42/metrics.json",
+   "key": [
+    "test_image_level",
+    "mcc"
+   ],
+   "expected": 0.893,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 1",
+   "name": "image test AUC CI low",
+   "file": "internal/seed42/metrics.json",
+   "key": [
+    "test_image_level",
+    "auc_bootstrap_ci",
+    0
+   ],
+   "expected": 0.942,
+   "tol": 0.002
+  },
+  {
+   "section": "Table 1",
+   "name": "image test AUC CI high",
+   "file": "internal/seed42/metrics.json",
+   "key": [
+    "test_image_level",
+    "auc_bootstrap_ci",
+    1
+   ],
+   "expected": 0.997,
+   "tol": 0.002
+  },
+  {
+   "section": "Table 1",
+   "name": "patient test auc",
+   "file": "internal/seed42/metrics.json",
+   "key": [
+    "test_patient_level",
+    "auc"
+   ],
+   "expected": 0.977,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 1",
+   "name": "patient test accuracy",
+   "file": "internal/seed42/metrics.json",
+   "key": [
+    "test_patient_level",
+    "accuracy"
+   ],
+   "expected": 0.983,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 1",
+   "name": "patient test sensitivity",
+   "file": "internal/seed42/metrics.json",
+   "key": [
+    "test_patient_level",
+    "sensitivity"
+   ],
+   "expected": 1.0,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 1",
+   "name": "patient test specificity",
+   "file": "internal/seed42/metrics.json",
+   "key": [
+    "test_patient_level",
+    "specificity"
+   ],
+   "expected": 0.952,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 1",
+   "name": "patient test mcc",
+   "file": "internal/seed42/metrics.json",
+   "key": [
+    "test_patient_level",
+    "mcc"
+   ],
+   "expected": 0.963,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 1",
+   "name": "patient test AUC CI low",
+   "file": "internal/seed42/metrics.json",
+   "key": [
+    "test_patient_level",
+    "auc_bootstrap_ci",
+    0
+   ],
+   "expected": 0.917,
+   "tol": 0.002
+  },
+  {
+   "section": "Table 1",
+   "name": "patient test AUC CI high",
+   "file": "internal/seed42/metrics.json",
+   "key": [
+    "test_patient_level",
+    "auc_bootstrap_ci",
+    1
+   ],
+   "expected": 1.0,
+   "tol": 0.002
+  },
+  {
+   "section": "Table 1",
+   "name": "test patient specificity Wilson low",
+   "file": "internal/seed42/metrics.json",
+   "key": [
+    "test_patient_level",
+    "specificity_wilson_ci",
+    0
+   ],
+   "expected": 0.773,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 1",
+   "name": "test patient sensitivity Wilson low",
+   "file": "internal/seed42/metrics.json",
+   "key": [
+    "test_patient_level",
+    "sensitivity_wilson_ci",
+    0
+   ],
+   "expected": 0.906,
+   "tol": 0.0015
+  },
+  {
+   "section": "Sec 4.1",
+   "name": "clustered CI image auc low",
+   "file": "supplementary_stats.json",
+   "key": [
+    "clustered_ci",
+    "image_level",
+    "ci",
+    "auc",
+    0
+   ],
+   "expected": 0.935,
+   "tol": 0.002
+  },
+  {
+   "section": "Sec 4.1",
+   "name": "clustered CI image auc high",
+   "file": "supplementary_stats.json",
+   "key": [
+    "clustered_ci",
+    "image_level",
+    "ci",
+    "auc",
+    1
+   ],
+   "expected": 1.0,
+   "tol": 0.002
+  },
+  {
+   "section": "Sec 4.1",
+   "name": "clustered CI image accuracy low",
+   "file": "supplementary_stats.json",
+   "key": [
+    "clustered_ci",
+    "image_level",
+    "ci",
+    "accuracy",
+    0
+   ],
+   "expected": 0.919,
+   "tol": 0.002
+  },
+  {
+   "section": "Sec 4.1",
+   "name": "clustered CI image accuracy high",
+   "file": "supplementary_stats.json",
+   "key": [
+    "clustered_ci",
+    "image_level",
+    "ci",
+    "accuracy",
+    1
+   ],
+   "expected": 0.993,
+   "tol": 0.002
+  },
+  {
+   "section": "Sec 4.1",
+   "name": "clustered CI image sensitivity low",
+   "file": "supplementary_stats.json",
+   "key": [
+    "clustered_ci",
+    "image_level",
+    "ci",
+    "sensitivity",
+    0
+   ],
+   "expected": 0.97,
+   "tol": 0.002
+  },
+  {
+   "section": "Sec 4.1",
+   "name": "clustered CI image sensitivity high",
+   "file": "supplementary_stats.json",
+   "key": [
+    "clustered_ci",
+    "image_level",
+    "ci",
+    "sensitivity",
+    1
+   ],
+   "expected": 1.0,
+   "tol": 0.002
+  },
+  {
+   "section": "Sec 4.1",
+   "name": "clustered CI image specificity low",
+   "file": "supplementary_stats.json",
+   "key": [
+    "clustered_ci",
+    "image_level",
+    "ci",
+    "specificity",
+    0
+   ],
+   "expected": 0.742,
+   "tol": 0.002
+  },
+  {
+   "section": "Sec 4.1",
+   "name": "clustered CI image specificity high",
+   "file": "supplementary_stats.json",
+   "key": [
+    "clustered_ci",
+    "image_level",
+    "ci",
+    "specificity",
+    1
+   ],
+   "expected": 0.976,
+   "tol": 0.002
+  },
+  {
+   "section": "Sec 4.1",
+   "name": "clustered CI image mcc low",
+   "file": "supplementary_stats.json",
+   "key": [
+    "clustered_ci",
+    "image_level",
+    "ci",
+    "mcc",
+    0
+   ],
+   "expected": 0.795,
+   "tol": 0.002
+  },
+  {
+   "section": "Sec 4.1",
+   "name": "clustered CI image mcc high",
+   "file": "supplementary_stats.json",
+   "key": [
+    "clustered_ci",
+    "image_level",
+    "ci",
+    "mcc",
+    1
+   ],
+   "expected": 0.979,
+   "tol": 0.002
+  },
+  {
+   "section": "Table 2",
+   "name": "auc image seed 42",
+   "file": "table2_multiseed.json",
+   "key": [
+    "metrics",
+    "auc_image",
+    "values",
+    0
+   ],
+   "expected": 0.976,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 2",
+   "name": "auc patient seed 42",
+   "file": "table2_multiseed.json",
+   "key": [
+    "metrics",
+    "auc_patient",
+    "values",
+    0
+   ],
+   "expected": 0.977,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 2",
+   "name": "auc image seed 123",
+   "file": "table2_multiseed.json",
+   "key": [
+    "metrics",
+    "auc_image",
+    "values",
+    1
+   ],
+   "expected": 0.971,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 2",
+   "name": "auc patient seed 123",
+   "file": "table2_multiseed.json",
+   "key": [
+    "metrics",
+    "auc_patient",
+    "values",
+    1
+   ],
+   "expected": 0.996,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 2",
+   "name": "auc image seed 2024",
+   "file": "table2_multiseed.json",
+   "key": [
+    "metrics",
+    "auc_image",
+    "values",
+    2
+   ],
+   "expected": 0.899,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 2",
+   "name": "auc patient seed 2024",
+   "file": "table2_multiseed.json",
+   "key": [
+    "metrics",
+    "auc_patient",
+    "values",
+    2
+   ],
+   "expected": 0.934,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 2",
+   "name": "auc image mean",
+   "file": "table2_multiseed.json",
+   "key": [
+    "metrics",
+    "auc_image",
+    "mean"
+   ],
+   "expected": 0.948,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 2",
+   "name": "auc image SD",
+   "file": "table2_multiseed.json",
+   "key": [
+    "metrics",
+    "auc_image",
+    "sd"
+   ],
+   "expected": 0.043,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 2",
+   "name": "auc patient mean",
+   "file": "table2_multiseed.json",
+   "key": [
+    "metrics",
+    "auc_patient",
+    "mean"
+   ],
+   "expected": 0.969,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 2",
+   "name": "auc patient SD",
+   "file": "table2_multiseed.json",
+   "key": [
+    "metrics",
+    "auc_patient",
+    "sd"
+   ],
+   "expected": 0.032,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 2",
+   "name": "accuracy image seed 42",
+   "file": "table2_multiseed.json",
+   "key": [
+    "metrics",
+    "accuracy_image",
+    "values",
+    0
+   ],
+   "expected": 0.96,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 2",
+   "name": "accuracy patient seed 42",
+   "file": "table2_multiseed.json",
+   "key": [
+    "metrics",
+    "accuracy_patient",
+    "values",
+    0
+   ],
+   "expected": 0.983,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 2",
+   "name": "accuracy image seed 123",
+   "file": "table2_multiseed.json",
+   "key": [
+    "metrics",
+    "accuracy_image",
+    "values",
+    1
+   ],
+   "expected": 0.92,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 2",
+   "name": "accuracy patient seed 123",
+   "file": "table2_multiseed.json",
+   "key": [
+    "metrics",
+    "accuracy_patient",
+    "values",
+    1
+   ],
+   "expected": 0.948,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 2",
+   "name": "accuracy image seed 2024",
+   "file": "table2_multiseed.json",
+   "key": [
+    "metrics",
+    "accuracy_image",
+    "values",
+    2
+   ],
+   "expected": 0.898,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 2",
+   "name": "accuracy patient seed 2024",
+   "file": "table2_multiseed.json",
+   "key": [
+    "metrics",
+    "accuracy_patient",
+    "values",
+    2
+   ],
+   "expected": 0.879,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 2",
+   "name": "accuracy image mean",
+   "file": "table2_multiseed.json",
+   "key": [
+    "metrics",
+    "accuracy_image",
+    "mean"
+   ],
+   "expected": 0.926,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 2",
+   "name": "accuracy image SD",
+   "file": "table2_multiseed.json",
+   "key": [
+    "metrics",
+    "accuracy_image",
+    "sd"
+   ],
+   "expected": 0.032,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 2",
+   "name": "accuracy patient mean",
+   "file": "table2_multiseed.json",
+   "key": [
+    "metrics",
+    "accuracy_patient",
+    "mean"
+   ],
+   "expected": 0.937,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 2",
+   "name": "accuracy patient SD",
+   "file": "table2_multiseed.json",
+   "key": [
+    "metrics",
+    "accuracy_patient",
+    "sd"
+   ],
+   "expected": 0.053,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 2",
+   "name": "mcc image seed 42",
+   "file": "table2_multiseed.json",
+   "key": [
+    "metrics",
+    "mcc_image",
+    "values",
+    0
+   ],
+   "expected": 0.893,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 2",
+   "name": "mcc patient seed 42",
+   "file": "table2_multiseed.json",
+   "key": [
+    "metrics",
+    "mcc_patient",
+    "values",
+    0
+   ],
+   "expected": 0.963,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 2",
+   "name": "mcc image seed 123",
+   "file": "table2_multiseed.json",
+   "key": [
+    "metrics",
+    "mcc_image",
+    "values",
+    1
+   ],
+   "expected": 0.813,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 2",
+   "name": "mcc patient seed 123",
+   "file": "table2_multiseed.json",
+   "key": [
+    "metrics",
+    "mcc_patient",
+    "values",
+    1
+   ],
+   "expected": 0.89,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 2",
+   "name": "mcc image seed 2024",
+   "file": "table2_multiseed.json",
+   "key": [
+    "metrics",
+    "mcc_image",
+    "values",
+    2
+   ],
+   "expected": 0.714,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 2",
+   "name": "mcc patient seed 2024",
+   "file": "table2_multiseed.json",
+   "key": [
+    "metrics",
+    "mcc_patient",
+    "values",
+    2
+   ],
+   "expected": 0.737,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 2",
+   "name": "mcc image mean",
+   "file": "table2_multiseed.json",
+   "key": [
+    "metrics",
+    "mcc_image",
+    "mean"
+   ],
+   "expected": 0.807,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 2",
+   "name": "mcc image SD",
+   "file": "table2_multiseed.json",
+   "key": [
+    "metrics",
+    "mcc_image",
+    "sd"
+   ],
+   "expected": 0.09,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 2",
+   "name": "mcc patient mean",
+   "file": "table2_multiseed.json",
+   "key": [
+    "metrics",
+    "mcc_patient",
+    "mean"
+   ],
+   "expected": 0.863,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 2",
+   "name": "mcc patient SD",
+   "file": "table2_multiseed.json",
+   "key": [
+    "metrics",
+    "mcc_patient",
+    "sd"
+   ],
+   "expected": 0.116,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 2",
+   "name": "test images per seed (123)",
+   "file": "table2_multiseed.json",
+   "key": [
+    "n_test_images",
+    1
+   ],
+   "expected": 149,
+   "tol": 0
+  },
+  {
+   "section": "Table 2",
+   "name": "test images per seed (2024)",
+   "file": "table2_multiseed.json",
+   "key": [
+    "n_test_images",
+    2
+   ],
+   "expected": 166,
+   "tol": 0
+  },
+  {
+   "section": "Table 3a",
+   "name": "single_resnet50 AUC",
+   "file": "ablation/table3a_composition.json",
+   "key": [
+    "configs",
+    {
+     "key": "single_resnet50"
+    },
+    "auc"
+   ],
+   "expected": 0.97,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 3a",
+   "name": "single_resnet50 accuracy@0.5",
+   "file": "ablation/table3a_composition.json",
+   "key": [
+    "configs",
+    {
+     "key": "single_resnet50"
+    },
+    "accuracy_at_0.5"
+   ],
+   "expected": 0.913,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 3a",
+   "name": "single_effb3 AUC",
+   "file": "ablation/table3a_composition.json",
+   "key": [
+    "configs",
+    {
+     "key": "single_effb3"
+    },
+    "auc"
+   ],
+   "expected": 0.96,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 3a",
+   "name": "single_effb3 accuracy@0.5",
+   "file": "ablation/table3a_composition.json",
+   "key": [
+    "configs",
+    {
+     "key": "single_effb3"
+    },
+    "accuracy_at_0.5"
+   ],
+   "expected": 0.94,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 3a",
+   "name": "resnet50_ens AUC",
+   "file": "ablation/table3a_composition.json",
+   "key": [
+    "configs",
+    {
+     "key": "resnet50_ens"
+    },
+    "auc"
+   ],
+   "expected": 0.975,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 3a",
+   "name": "resnet50_ens accuracy@0.5",
+   "file": "ablation/table3a_composition.json",
+   "key": [
+    "configs",
+    {
+     "key": "resnet50_ens"
+    },
+    "accuracy_at_0.5"
+   ],
+   "expected": 0.913,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 3a",
+   "name": "effb3_ens AUC",
+   "file": "ablation/table3a_composition.json",
+   "key": [
+    "configs",
+    {
+     "key": "effb3_ens"
+    },
+    "auc"
+   ],
+   "expected": 0.973,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 3a",
+   "name": "effb3_ens accuracy@0.5",
+   "file": "ablation/table3a_composition.json",
+   "key": [
+    "configs",
+    {
+     "key": "effb3_ens"
+    },
+    "accuracy_at_0.5"
+   ],
+   "expected": 0.947,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 3a",
+   "name": "ensemble AUC",
+   "file": "ablation/table3a_composition.json",
+   "key": [
+    "configs",
+    {
+     "key": "ensemble"
+    },
+    "auc"
+   ],
+   "expected": 0.976,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 3a",
+   "name": "ensemble accuracy@0.5",
+   "file": "ablation/table3a_composition.json",
+   "key": [
+    "configs",
+    {
+     "key": "ensemble"
+    },
+    "accuracy_at_0.5"
+   ],
+   "expected": 0.947,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 3a",
+   "name": "DeLong p single_resnet50 vs ensemble",
+   "file": "ablation/table3a_composition.json",
+   "key": [
+    "tests",
+    {
+     "a": "single_resnet50",
+     "b": "ensemble"
+    },
+    "delong_p"
+   ],
+   "expected": 0.207,
+   "tol": 0.005
+  },
+  {
+   "section": "Table 3a",
+   "name": "DeLong p single_effb3 vs ensemble",
+   "file": "ablation/table3a_composition.json",
+   "key": [
+    "tests",
+    {
+     "a": "single_effb3",
+     "b": "ensemble"
+    },
+    "delong_p"
+   ],
+   "expected": 0.167,
+   "tol": 0.005
+  },
+  {
+   "section": "Table 3a",
+   "name": "DeLong p resnet50_ens vs effb3_ens",
+   "file": "ablation/table3a_composition.json",
+   "key": [
+    "tests",
+    {
+     "a": "resnet50_ens",
+     "b": "effb3_ens"
+    },
+    "delong_p"
+   ],
+   "expected": 0.742,
+   "tol": 0.005
+  },
+  {
+   "section": "Table 3b",
+   "name": "baseline_no_mixup_no_dr AUC (paper range starts 0.96)",
+   "file": "ablation/table3b_mixup_domainrand.json",
+   "key": [
+    "variants",
+    {
+     "variant": "baseline_no_mixup_no_dr"
+    },
+    "auc"
+   ],
+   "expected": 0.96,
+   "tol": 0.0015,
+   "info_only": true
+  },
+  {
+   "section": "Table 3b",
+   "name": "mixup_only AUC (paper range starts 0.96)",
+   "file": "ablation/table3b_mixup_domainrand.json",
+   "key": [
+    "variants",
+    {
+     "variant": "mixup_only"
+    },
+    "auc"
+   ],
+   "expected": 0.96,
+   "tol": 0.0015,
+   "info_only": true
+  },
+  {
+   "section": "Table 3b",
+   "name": "domain_rand_only AUC (paper range starts 0.965)",
+   "file": "ablation/table3b_mixup_domainrand.json",
+   "key": [
+    "variants",
+    {
+     "variant": "domain_rand_only"
+    },
+    "auc"
+   ],
+   "expected": 0.965,
+   "tol": 0.0015,
+   "info_only": true
+  },
+  {
+   "section": "Table 3b",
+   "name": "mixup_plus_domain_rand AUC (paper range starts 0.973)",
+   "file": "ablation/table3b_mixup_domainrand.json",
+   "key": [
+    "variants",
+    {
+     "variant": "mixup_plus_domain_rand"
+    },
+    "auc"
+   ],
+   "expected": 0.973,
+   "tol": 0.0015,
+   "info_only": true
+  },
+  {
+   "section": "Table 4",
+   "name": "quality 2-4 (poor) n",
+   "file": "internal/seed42/quality_stratified_report.json",
+   "key": [
+    {
+     "quality_bucket": "2-4 (poor)"
+    },
+    "n"
+   ],
+   "expected": 11,
+   "tol": 0
+  },
+  {
+   "section": "Table 4",
+   "name": "quality 2-4 (poor) accuracy",
+   "file": "internal/seed42/quality_stratified_report.json",
+   "key": [
+    {
+     "quality_bucket": "2-4 (poor)"
+    },
+    "accuracy"
+   ],
+   "expected": 0.727,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 4",
+   "name": "quality 4-6 (fair) n",
+   "file": "internal/seed42/quality_stratified_report.json",
+   "key": [
+    {
+     "quality_bucket": "4-6 (fair)"
+    },
+    "n"
+   ],
+   "expected": 63,
+   "tol": 0
+  },
+  {
+   "section": "Table 4",
+   "name": "quality 4-6 (fair) accuracy",
+   "file": "internal/seed42/quality_stratified_report.json",
+   "key": [
+    {
+     "quality_bucket": "4-6 (fair)"
+    },
+    "accuracy"
+   ],
+   "expected": 0.968,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 4",
+   "name": "quality 6-8 (good) n",
+   "file": "internal/seed42/quality_stratified_report.json",
+   "key": [
+    {
+     "quality_bucket": "6-8 (good)"
+    },
+    "n"
+   ],
+   "expected": 76,
+   "tol": 0
+  },
+  {
+   "section": "Table 4",
+   "name": "quality 6-8 (good) accuracy",
+   "file": "internal/seed42/quality_stratified_report.json",
+   "key": [
+    {
+     "quality_bucket": "6-8 (good)"
+    },
+    "accuracy"
+   ],
+   "expected": 0.961,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 4",
+   "name": "quality 4-6 AUC",
+   "file": "internal/seed42/quality_stratified_report.json",
+   "key": [
+    {
+     "quality_bucket": "4-6 (fair)"
+    },
+    "auc"
+   ],
+   "expected": 0.973,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 4",
+   "name": "quality 6-8 AUC",
+   "file": "internal/seed42/quality_stratified_report.json",
+   "key": [
+    {
+     "quality_bucket": "6-8 (good)"
+    },
+    "auc"
+   ],
+   "expected": 0.987,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 5",
+   "name": "papila_per_eye auc",
+   "file": "external/zero_shot_metrics.json",
+   "key": [
+    "papila_per_eye",
+    "auc"
+   ],
+   "expected": 0.571,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 5",
+   "name": "papila_per_eye accuracy",
+   "file": "external/zero_shot_metrics.json",
+   "key": [
+    "papila_per_eye",
+    "accuracy"
+   ],
+   "expected": 0.301,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 5",
+   "name": "papila_per_eye sensitivity",
+   "file": "external/zero_shot_metrics.json",
+   "key": [
+    "papila_per_eye",
+    "sensitivity"
+   ],
+   "expected": 0.948,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 5",
+   "name": "papila_per_eye specificity",
+   "file": "external/zero_shot_metrics.json",
+   "key": [
+    "papila_per_eye",
+    "specificity"
+   ],
+   "expected": 0.0,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 5",
+   "name": "papila_per_eye mcc",
+   "file": "external/zero_shot_metrics.json",
+   "key": [
+    "papila_per_eye",
+    "mcc"
+   ],
+   "expected": -0.189,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 5",
+   "name": "papila_per_eye AUC CI low",
+   "file": "external/zero_shot_metrics.json",
+   "key": [
+    "papila_per_eye",
+    "auc_bootstrap_ci",
+    0
+   ],
+   "expected": 0.511,
+   "tol": 0.002
+  },
+  {
+   "section": "Table 5",
+   "name": "papila_per_eye AUC CI high",
+   "file": "external/zero_shot_metrics.json",
+   "key": [
+    "papila_per_eye",
+    "auc_bootstrap_ci",
+    1
+   ],
+   "expected": 0.627,
+   "tol": 0.002
+  },
+  {
+   "section": "Table 5",
+   "name": "origa auc",
+   "file": "external/zero_shot_metrics.json",
+   "key": [
+    "origa",
+    "auc"
+   ],
+   "expected": 0.564,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 5",
+   "name": "origa accuracy",
+   "file": "external/zero_shot_metrics.json",
+   "key": [
+    "origa",
+    "accuracy"
+   ],
+   "expected": 0.279,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 5",
+   "name": "origa sensitivity",
+   "file": "external/zero_shot_metrics.json",
+   "key": [
+    "origa",
+    "sensitivity"
+   ],
+   "expected": 0.946,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 5",
+   "name": "origa specificity",
+   "file": "external/zero_shot_metrics.json",
+   "key": [
+    "origa",
+    "specificity"
+   ],
+   "expected": 0.046,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 5",
+   "name": "origa mcc",
+   "file": "external/zero_shot_metrics.json",
+   "key": [
+    "origa",
+    "mcc"
+   ],
+   "expected": -0.016,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 5",
+   "name": "origa AUC CI low",
+   "file": "external/zero_shot_metrics.json",
+   "key": [
+    "origa",
+    "auc_bootstrap_ci",
+    0
+   ],
+   "expected": 0.51,
+   "tol": 0.002
+  },
+  {
+   "section": "Table 5",
+   "name": "origa AUC CI high",
+   "file": "external/zero_shot_metrics.json",
+   "key": [
+    "origa",
+    "auc_bootstrap_ci",
+    1
+   ],
+   "expected": 0.612,
+   "tol": 0.002
+  },
+  {
+   "section": "Table 5",
+   "name": "papila_per_patient auc",
+   "file": "supplementary_stats.json",
+   "key": [
+    "papila_per_patient",
+    "auc"
+   ],
+   "expected": 0.574,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 5",
+   "name": "papila_per_patient accuracy",
+   "file": "supplementary_stats.json",
+   "key": [
+    "papila_per_patient",
+    "accuracy"
+   ],
+   "expected": 0.324,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 5",
+   "name": "papila_per_patient sensitivity",
+   "file": "supplementary_stats.json",
+   "key": [
+    "papila_per_patient",
+    "sensitivity"
+   ],
+   "expected": 0.975,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 5",
+   "name": "papila_per_patient specificity",
+   "file": "supplementary_stats.json",
+   "key": [
+    "papila_per_patient",
+    "specificity"
+   ],
+   "expected": 0.0,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 5",
+   "name": "papila_per_patient mcc",
+   "file": "supplementary_stats.json",
+   "key": [
+    "papila_per_patient",
+    "mcc"
+   ],
+   "expected": -0.129,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 5",
+   "name": "papila_per_patient AUC CI low",
+   "file": "supplementary_stats.json",
+   "key": [
+    "papila_per_patient",
+    "auc_ci",
+    0
+   ],
+   "expected": 0.493,
+   "tol": 0.002
+  },
+  {
+   "section": "Table 5",
+   "name": "papila_per_patient AUC CI high",
+   "file": "supplementary_stats.json",
+   "key": [
+    "papila_per_patient",
+    "auc_ci",
+    1
+   ],
+   "expected": 0.657,
+   "tol": 0.002
+  },
+  {
+   "section": "Table 6",
+   "name": "PAPILA zero_shot auc",
+   "file": "adaptation/results.json",
+   "key": [
+    "part1",
+    "PAPILA",
+    "zero_shot",
+    "auc"
+   ],
+   "expected": 0.572,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 6",
+   "name": "PAPILA zero_shot sens",
+   "file": "adaptation/results.json",
+   "key": [
+    "part1",
+    "PAPILA",
+    "zero_shot",
+    "sens"
+   ],
+   "expected": 0.955,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 6",
+   "name": "PAPILA zero_shot spec",
+   "file": "adaptation/results.json",
+   "key": [
+    "part1",
+    "PAPILA",
+    "zero_shot",
+    "spec"
+   ],
+   "expected": 0.0,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 6",
+   "name": "PAPILA zero_shot mcc",
+   "file": "adaptation/results.json",
+   "key": [
+    "part1",
+    "PAPILA",
+    "zero_shot",
+    "mcc"
+   ],
+   "expected": -0.177,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 6",
+   "name": "PAPILA zero_shot brier",
+   "file": "adaptation/results.json",
+   "key": [
+    "part1",
+    "PAPILA",
+    "zero_shot",
+    "brier"
+   ],
+   "expected": 0.312,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 6",
+   "name": "PAPILA zero_shot ece",
+   "file": "adaptation/results.json",
+   "key": [
+    "part1",
+    "PAPILA",
+    "zero_shot",
+    "ece"
+   ],
+   "expected": 0.323,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 6",
+   "name": "PAPILA adabn auc",
+   "file": "adaptation/results.json",
+   "key": [
+    "part1",
+    "PAPILA",
+    "adabn",
+    "auc"
+   ],
+   "expected": 0.524,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 6",
+   "name": "PAPILA adabn sens",
+   "file": "adaptation/results.json",
+   "key": [
+    "part1",
+    "PAPILA",
+    "adabn",
+    "sens"
+   ],
+   "expected": 0.923,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 6",
+   "name": "PAPILA adabn spec",
+   "file": "adaptation/results.json",
+   "key": [
+    "part1",
+    "PAPILA",
+    "adabn",
+    "spec"
+   ],
+   "expected": 0.018,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 6",
+   "name": "PAPILA adabn mcc",
+   "file": "adaptation/results.json",
+   "key": [
+    "part1",
+    "PAPILA",
+    "adabn",
+    "mcc"
+   ],
+   "expected": -0.147,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 6",
+   "name": "PAPILA adabn brier",
+   "file": "adaptation/results.json",
+   "key": [
+    "part1",
+    "PAPILA",
+    "adabn",
+    "brier"
+   ],
+   "expected": 0.284,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 6",
+   "name": "PAPILA adabn ece",
+   "file": "adaptation/results.json",
+   "key": [
+    "part1",
+    "PAPILA",
+    "adabn",
+    "ece"
+   ],
+   "expected": 0.271,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 6",
+   "name": "PAPILA DeLong p",
+   "file": "adaptation/results.json",
+   "key": [
+    "part1",
+    "PAPILA",
+    "delong_p"
+   ],
+   "expected": 0.01,
+   "tol": 0.002
+  },
+  {
+   "section": "Table 6",
+   "name": "ORIGA zero_shot auc",
+   "file": "adaptation/results.json",
+   "key": [
+    "part1",
+    "ORIGA",
+    "zero_shot",
+    "auc"
+   ],
+   "expected": 0.562,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 6",
+   "name": "ORIGA zero_shot sens",
+   "file": "adaptation/results.json",
+   "key": [
+    "part1",
+    "ORIGA",
+    "zero_shot",
+    "sens"
+   ],
+   "expected": 0.946,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 6",
+   "name": "ORIGA zero_shot spec",
+   "file": "adaptation/results.json",
+   "key": [
+    "part1",
+    "ORIGA",
+    "zero_shot",
+    "spec"
+   ],
+   "expected": 0.046,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 6",
+   "name": "ORIGA zero_shot mcc",
+   "file": "adaptation/results.json",
+   "key": [
+    "part1",
+    "ORIGA",
+    "zero_shot",
+    "mcc"
+   ],
+   "expected": -0.016,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 6",
+   "name": "ORIGA zero_shot brier",
+   "file": "adaptation/results.json",
+   "key": [
+    "part1",
+    "ORIGA",
+    "zero_shot",
+    "brier"
+   ],
+   "expected": 0.314,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 6",
+   "name": "ORIGA zero_shot ece",
+   "file": "adaptation/results.json",
+   "key": [
+    "part1",
+    "ORIGA",
+    "zero_shot",
+    "ece"
+   ],
+   "expected": 0.35,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 6",
+   "name": "ORIGA adabn auc",
+   "file": "adaptation/results.json",
+   "key": [
+    "part1",
+    "ORIGA",
+    "adabn",
+    "auc"
+   ],
+   "expected": 0.548,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 6",
+   "name": "ORIGA adabn sens",
+   "file": "adaptation/results.json",
+   "key": [
+    "part1",
+    "ORIGA",
+    "adabn",
+    "sens"
+   ],
+   "expected": 0.94,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 6",
+   "name": "ORIGA adabn spec",
+   "file": "adaptation/results.json",
+   "key": [
+    "part1",
+    "ORIGA",
+    "adabn",
+    "spec"
+   ],
+   "expected": 0.091,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 6",
+   "name": "ORIGA adabn mcc",
+   "file": "adaptation/results.json",
+   "key": [
+    "part1",
+    "ORIGA",
+    "adabn",
+    "mcc"
+   ],
+   "expected": 0.05,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 6",
+   "name": "ORIGA adabn brier",
+   "file": "adaptation/results.json",
+   "key": [
+    "part1",
+    "ORIGA",
+    "adabn",
+    "brier"
+   ],
+   "expected": 0.287,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 6",
+   "name": "ORIGA adabn ece",
+   "file": "adaptation/results.json",
+   "key": [
+    "part1",
+    "ORIGA",
+    "adabn",
+    "ece"
+   ],
+   "expected": 0.308,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 6",
+   "name": "ORIGA DeLong p",
+   "file": "adaptation/results.json",
+   "key": [
+    "part1",
+    "ORIGA",
+    "delong_p"
+   ],
+   "expected": 0.373,
+   "tol": 0.002
+  },
+  {
+   "section": "Table 7",
+   "name": "bn_only AUC mean, 20%",
+   "file": "adaptation/part2_summary.csv",
+   "where": {
+    "mode": "bn_only",
+    "fraction": 0.2
+   },
+   "column": "auc_mean",
+   "expected": 0.508,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 7",
+   "name": "bn_only AUC mean, 35%",
+   "file": "adaptation/part2_summary.csv",
+   "where": {
+    "mode": "bn_only",
+    "fraction": 0.35
+   },
+   "column": "auc_mean",
+   "expected": 0.504,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 7",
+   "name": "bn_only AUC mean, 50%",
+   "file": "adaptation/part2_summary.csv",
+   "where": {
+    "mode": "bn_only",
+    "fraction": 0.5
+   },
+   "column": "auc_mean",
+   "expected": 0.503,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 7",
+   "name": "head_only AUC mean, 20%",
+   "file": "adaptation/part2_summary.csv",
+   "where": {
+    "mode": "head_only",
+    "fraction": 0.2
+   },
+   "column": "auc_mean",
+   "expected": 0.669,
+   "tol": 0.02
+  },
+  {
+   "section": "Table 7",
+   "name": "head_only AUC mean, 35%",
+   "file": "adaptation/part2_summary.csv",
+   "where": {
+    "mode": "head_only",
+    "fraction": 0.35
+   },
+   "column": "auc_mean",
+   "expected": 0.718,
+   "tol": 0.02
+  },
+  {
+   "section": "Table 7",
+   "name": "head_only AUC mean, 50%",
+   "file": "adaptation/part2_summary.csv",
+   "where": {
+    "mode": "head_only",
+    "fraction": 0.5
+   },
+   "column": "auc_mean",
+   "expected": 0.749,
+   "tol": 0.02
+  },
+  {
+   "section": "Table 7",
+   "name": "block_head_bnfrozen AUC mean, 20%",
+   "file": "adaptation/part2_summary.csv",
+   "where": {
+    "mode": "block_head_bnfrozen",
+    "fraction": 0.2
+   },
+   "column": "auc_mean",
+   "expected": 0.674,
+   "tol": 0.02
+  },
+  {
+   "section": "Table 7",
+   "name": "block_head_bnfrozen AUC mean, 35%",
+   "file": "adaptation/part2_summary.csv",
+   "where": {
+    "mode": "block_head_bnfrozen",
+    "fraction": 0.35
+   },
+   "column": "auc_mean",
+   "expected": 0.752,
+   "tol": 0.02
+  },
+  {
+   "section": "Table 7",
+   "name": "block_head_bnfrozen AUC mean, 50%",
+   "file": "adaptation/part2_summary.csv",
+   "where": {
+    "mode": "block_head_bnfrozen",
+    "fraction": 0.5
+   },
+   "column": "auc_mean",
+   "expected": 0.782,
+   "tol": 0.02
+  },
+  {
+   "section": "Table 7",
+   "name": "block_head_bntrain AUC mean, 20%",
+   "file": "adaptation/part2_summary.csv",
+   "where": {
+    "mode": "block_head_bntrain",
+    "fraction": 0.2
+   },
+   "column": "auc_mean",
+   "expected": 0.62,
+   "tol": 0.02
+  },
+  {
+   "section": "Table 7",
+   "name": "block_head_bntrain AUC mean, 35%",
+   "file": "adaptation/part2_summary.csv",
+   "where": {
+    "mode": "block_head_bntrain",
+    "fraction": 0.35
+   },
+   "column": "auc_mean",
+   "expected": 0.673,
+   "tol": 0.02
+  },
+  {
+   "section": "Table 7",
+   "name": "block_head_bntrain AUC mean, 50%",
+   "file": "adaptation/part2_summary.csv",
+   "where": {
+    "mode": "block_head_bntrain",
+    "fraction": 0.5
+   },
+   "column": "auc_mean",
+   "expected": 0.708,
+   "tol": 0.02
+  },
+  {
+   "section": "Table 7",
+   "name": "head_only balanced acc, 50%",
+   "file": "adaptation/part2_summary.csv",
+   "where": {
+    "mode": "head_only",
+    "fraction": 0.5
+   },
+   "column": "bal_acc_mean",
+   "expected": 0.687,
+   "tol": 0.02
+  },
+  {
+   "section": "Table 7",
+   "name": "head_only ECE, 50%",
+   "file": "adaptation/part2_summary.csv",
+   "where": {
+    "mode": "head_only",
+    "fraction": 0.5
+   },
+   "column": "ece_mean",
+   "expected": 0.142,
+   "tol": 0.02
+  },
+  {
+   "section": "Table 7",
+   "name": "block_head_bnfrozen balanced acc, 50%",
+   "file": "adaptation/part2_summary.csv",
+   "where": {
+    "mode": "block_head_bnfrozen",
+    "fraction": 0.5
+   },
+   "column": "bal_acc_mean",
+   "expected": 0.715,
+   "tol": 0.02
+  },
+  {
+   "section": "Table 7",
+   "name": "block_head_bnfrozen ECE, 50%",
+   "file": "adaptation/part2_summary.csv",
+   "where": {
+    "mode": "block_head_bnfrozen",
+    "fraction": 0.5
+   },
+   "column": "ece_mean",
+   "expected": 0.127,
+   "tol": 0.02
+  },
+  {
+   "section": "Table 7",
+   "name": "block_head_bntrain balanced acc, 50%",
+   "file": "adaptation/part2_summary.csv",
+   "where": {
+    "mode": "block_head_bntrain",
+    "fraction": 0.5
+   },
+   "column": "bal_acc_mean",
+   "expected": 0.646,
+   "tol": 0.02
+  },
+  {
+   "section": "Table 7",
+   "name": "block_head_bntrain ECE, 50%",
+   "file": "adaptation/part2_summary.csv",
+   "where": {
+    "mode": "block_head_bntrain",
+    "fraction": 0.5
+   },
+   "column": "ece_mean",
+   "expected": 0.146,
+   "tol": 0.02
+  },
+  {
+   "section": "Table 8",
+   "name": "ORIGA expert-mask CDR pooled AUC",
+   "file": "cdr/origa_cdr_real_results.json",
+   "key": [
+    "pooled_auc_all_origa"
+   ],
+   "expected": 0.828,
+   "tol": 0.0015
+  },
+  {
+   "section": "Sec 3.9",
+   "name": "ORIGA mask CDR vs label-file CDR, Pearson r",
+   "file": "cdr/origa_cdr_agreement.json",
+   "key": [
+    "pearson_r"
+   ],
+   "expected": 1.0,
+   "tol": 0.0005
+  },
+  {
+   "section": "Sec 5.3",
+   "name": "HYGD heuristic CDR test AUC",
+   "file": "cdr/hygd_cdr_heuristic_results.json",
+   "key": [
+    "test_image",
+    "auc"
+   ],
+   "expected": 0.42,
+   "tol": 0.005
+  },
+  {
+   "section": "Table 9",
+   "name": "hygd_test_image brier",
+   "file": "supplementary_stats.json",
+   "key": [
+    "calibration",
+    "hygd_test_image",
+    "brier"
+   ],
+   "expected": 0.106,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 9",
+   "name": "hygd_test_image ece",
+   "file": "supplementary_stats.json",
+   "key": [
+    "calibration",
+    "hygd_test_image",
+    "ece"
+   ],
+   "expected": 0.253,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 9",
+   "name": "hygd_test_image brier_prevalence_only",
+   "file": "supplementary_stats.json",
+   "key": [
+    "calibration",
+    "hygd_test_image",
+    "brier_prevalence_only"
+   ],
+   "expected": 0.189,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 9",
+   "name": "hygd_test_patient brier",
+   "file": "supplementary_stats.json",
+   "key": [
+    "calibration",
+    "hygd_test_patient",
+    "brier"
+   ],
+   "expected": 0.104,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 9",
+   "name": "hygd_test_patient ece",
+   "file": "supplementary_stats.json",
+   "key": [
+    "calibration",
+    "hygd_test_patient",
+    "ece"
+   ],
+   "expected": 0.267,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 9",
+   "name": "hygd_test_patient brier_prevalence_only",
+   "file": "supplementary_stats.json",
+   "key": [
+    "calibration",
+    "hygd_test_patient",
+    "brier_prevalence_only"
+   ],
+   "expected": 0.231,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 9",
+   "name": "papila_per_eye brier",
+   "file": "supplementary_stats.json",
+   "key": [
+    "calibration",
+    "papila_per_eye",
+    "brier"
+   ],
+   "expected": 0.312,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 9",
+   "name": "papila_per_eye ece",
+   "file": "supplementary_stats.json",
+   "key": [
+    "calibration",
+    "papila_per_eye",
+    "ece"
+   ],
+   "expected": 0.323,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 9",
+   "name": "papila_per_eye brier_prevalence_only",
+   "file": "supplementary_stats.json",
+   "key": [
+    "calibration",
+    "papila_per_eye",
+    "brier_prevalence_only"
+   ],
+   "expected": 0.217,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 9",
+   "name": "origa brier",
+   "file": "supplementary_stats.json",
+   "key": [
+    "calibration",
+    "origa",
+    "brier"
+   ],
+   "expected": 0.313,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 9",
+   "name": "origa ece",
+   "file": "supplementary_stats.json",
+   "key": [
+    "calibration",
+    "origa",
+    "ece"
+   ],
+   "expected": 0.35,
+   "tol": 0.0015
+  },
+  {
+   "section": "Table 9",
+   "name": "origa brier_prevalence_only",
+   "file": "supplementary_stats.json",
+   "key": [
+    "calibration",
+    "origa",
+    "brier_prevalence_only"
+   ],
+   "expected": 0.192,
+   "tol": 0.0015
+  },
+  {
+   "section": "Sec 3.1",
+   "name": "n_images",
+   "file": "dataset_audit.json",
+   "key": [
+    "hygd",
+    "n_images"
+   ],
+   "expected": 747,
+   "tol": 0
+  },
+  {
+   "section": "Sec 3.1",
+   "name": "n_patients",
+   "file": "dataset_audit.json",
+   "key": [
+    "hygd",
+    "n_patients"
+   ],
+   "expected": 288,
+   "tol": 0
+  },
+  {
+   "section": "Sec 3.1",
+   "name": "n_gon_pos",
+   "file": "dataset_audit.json",
+   "key": [
+    "hygd",
+    "n_gon_pos"
+   ],
+   "expected": 548,
+   "tol": 0
+  },
+  {
+   "section": "Sec 3.1",
+   "name": "n_gon_neg",
+   "file": "dataset_audit.json",
+   "key": [
+    "hygd",
+    "n_gon_neg"
+   ],
+   "expected": 199,
+   "tol": 0
+  },
+  {
+   "section": "Sec 3.1",
+   "name": "images_per_patient_max",
+   "file": "dataset_audit.json",
+   "key": [
+    "hygd",
+    "images_per_patient_max"
+   ],
+   "expected": 14,
+   "tol": 0
+  },
+  {
+   "section": "Sec 3.1",
+   "name": "images per patient mean",
+   "file": "dataset_audit.json",
+   "key": [
+    "hygd",
+    "images_per_patient_mean"
+   ],
+   "expected": 2.59,
+   "tol": 0.006
+  },
+  {
+   "section": "Sec 3.1",
+   "name": "quality min",
+   "file": "dataset_audit.json",
+   "key": [
+    "hygd",
+    "quality_min"
+   ],
+   "expected": 2.04,
+   "tol": 0.006
+  },
+  {
+   "section": "Sec 3.1",
+   "name": "quality max",
+   "file": "dataset_audit.json",
+   "key": [
+    "hygd",
+    "quality_max"
+   ],
+   "expected": 7.69,
+   "tol": 0.006
+  },
+  {
+   "section": "Sec 3.1",
+   "name": "quality mean",
+   "file": "dataset_audit.json",
+   "key": [
+    "hygd",
+    "quality_mean"
+   ],
+   "expected": 5.9,
+   "tol": 0.006
+  },
+  {
+   "section": "Sec 3.1",
+   "name": "quality SD",
+   "file": "dataset_audit.json",
+   "key": [
+    "hygd",
+    "quality_sd"
+   ],
+   "expected": 1.01,
+   "tol": 0.006
+  },
+  {
+   "section": "Sec 4.2",
+   "name": "seed 42 max images of one test patient",
+   "file": "dataset_audit.json",
+   "key": [
+    "splits",
+    "42",
+    "max_images_one_test_patient"
+   ],
+   "expected": 8,
+   "tol": 0
+  },
+  {
+   "section": "Sec 4.2",
+   "name": "seed 2024 max images of one test patient",
+   "file": "dataset_audit.json",
+   "key": [
+    "splits",
+    "2024",
+    "max_images_one_test_patient"
+   ],
+   "expected": 14,
+   "tol": 0
+  },
+  {
+   "section": "Sec 4.1",
+   "name": "test GON- images (seed 42)",
+   "file": "dataset_audit.json",
+   "key": [
+    "splits",
+    "42",
+    "test_gon_neg_images"
+   ],
+   "expected": 38,
+   "tol": 0
+  },
+  {
+   "section": "Sec 4.1",
+   "name": "test GON- patients (seed 42)",
+   "file": "dataset_audit.json",
+   "key": [
+    "splits",
+    "42",
+    "test_gon_neg_patients"
+   ],
+   "expected": 21,
+   "tol": 0
+  },
+  {
+   "section": "Sec 4.5",
+   "name": "width 1850-1899 px n",
+   "file": "dataset_audit.json",
+   "key": [
+    "width_vs_label",
+    "buckets",
+    {
+     "bucket": "1850-1899 px"
+    },
+    "n"
+   ],
+   "expected": 489,
+   "tol": 0
+  },
+  {
+   "section": "Sec 4.5",
+   "name": "width 1850-1899 px GON+ %",
+   "file": "dataset_audit.json",
+   "key": [
+    "width_vs_label",
+    "buckets",
+    {
+     "bucket": "1850-1899 px"
+    },
+    "gon_pos_pct"
+   ],
+   "expected": 60.9,
+   "tol": 0.06
+  },
+  {
+   "section": "Sec 4.5",
+   "name": "width 1900-1949 px n",
+   "file": "dataset_audit.json",
+   "key": [
+    "width_vs_label",
+    "buckets",
+    {
+     "bucket": "1900-1949 px"
+    },
+    "n"
+   ],
+   "expected": 237,
+   "tol": 0
+  },
+  {
+   "section": "Sec 4.5",
+   "name": "width 1900-1949 px GON+ %",
+   "file": "dataset_audit.json",
+   "key": [
+    "width_vs_label",
+    "buckets",
+    {
+     "bucket": "1900-1949 px"
+    },
+    "gon_pos_pct"
+   ],
+   "expected": 96.6,
+   "tol": 0.06
+  },
+  {
+   "section": "Sec 4.5",
+   "name": "width >= 1950 px n",
+   "file": "dataset_audit.json",
+   "key": [
+    "width_vs_label",
+    "buckets",
+    {
+     "bucket": ">= 1950 px"
+    },
+    "n"
+   ],
+   "expected": 21,
+   "tol": 0
+  },
+  {
+   "section": "Sec 4.5",
+   "name": "width >= 1950 px GON+ %",
+   "file": "dataset_audit.json",
+   "key": [
+    "width_vs_label",
+    "buckets",
+    {
+     "bucket": ">= 1950 px"
+    },
+    "gon_pos_pct"
+   ],
+   "expected": 100.0,
+   "tol": 0.06
+  },
+  {
+   "section": "Table 9",
+   "name": "HYGD image calib. slope",
+   "file": "revision/calibration_extra.json",
+   "key": [
+    "calibration",
+    "hygd_test_image",
+    "calibration_slope"
+   ],
+   "expected": 4.44,
+   "tol": 0.006
+  },
+  {
+   "section": "Table 9",
+   "name": "HYGD image calib. intercept",
+   "file": "revision/calibration_extra.json",
+   "key": [
+    "calibration",
+    "hygd_test_image",
+    "calibration_intercept"
+   ],
+   "expected": 0.86,
+   "tol": 0.006
+  },
+  {
+   "section": "Table 9",
+   "name": "HYGD patient calib. slope",
+   "file": "revision/calibration_extra.json",
+   "key": [
+    "calibration",
+    "hygd_test_patient",
+    "calibration_slope"
+   ],
+   "expected": 5.11,
+   "tol": 0.006
+  },
+  {
+   "section": "Table 9",
+   "name": "ORIGA calib. slope",
+   "file": "revision/calibration_extra.json",
+   "key": [
+    "calibration",
+    "origa",
+    "calibration_slope"
+   ],
+   "expected": 0.46,
+   "tol": 0.006
+  },
+  {
+   "section": "Table 9",
+   "name": "PAPILA calib. slope",
+   "file": "revision/calibration_extra.json",
+   "key": [
+    "calibration",
+    "papila_per_eye",
+    "calibration_slope"
+   ],
+   "expected": 0.24,
+   "tol": 0.006
+  },
+  {
+   "section": "Table 9",
+   "name": "HYGD image ECE equal-mass",
+   "file": "revision/calibration_extra.json",
+   "key": [
+    "calibration",
+    "hygd_test_image",
+    "ece_equal_mass"
+   ],
+   "expected": 0.256,
+   "tol": 0.0006
+  },
+  {
+   "section": "Table 9",
+   "name": "HYGD image ECE after Platt",
+   "file": "revision/calibration_extra.json",
+   "key": [
+    "recalibration",
+    "hygd_test_image",
+    "platt",
+    "ece_equal_width"
+   ],
+   "expected": 0.051,
+   "tol": 0.0006
+  },
+  {
+   "section": "Table 9",
+   "name": "ORIGA ECE after Platt",
+   "file": "revision/calibration_extra.json",
+   "key": [
+    "recalibration",
+    "origa",
+    "platt",
+    "ece_equal_width"
+   ],
+   "expected": 0.631,
+   "tol": 0.0006
+  },
+  {
+   "section": "Table 9",
+   "name": "PAPILA ECE after Platt",
+   "file": "revision/calibration_extra.json",
+   "key": [
+    "recalibration",
+    "papila_per_eye",
+    "platt",
+    "ece_equal_width"
+   ],
+   "expected": 0.615,
+   "tol": 0.0006
+  },
+  {
+   "section": "Table 5",
+   "name": "PAPILA per-eye clustered AUC CI low",
+   "file": "revision/calibration_extra.json",
+   "key": [
+    "papila_per_eye_clustered",
+    "cluster_bootstrap_ci",
+    "auc",
+    0
+   ],
+   "expected": 0.499,
+   "tol": 0.0006
+  },
+  {
+   "section": "Table 5",
+   "name": "PAPILA per-eye clustered AUC CI high",
+   "file": "revision/calibration_extra.json",
+   "key": [
+    "papila_per_eye_clustered",
+    "cluster_bootstrap_ci",
+    "auc",
+    1
+   ],
+   "expected": 0.646,
+   "tol": 0.0006
+  },
+  {
+   "section": "Table 5",
+   "name": "PAPILA per-patient accuracy Wilson low",
+   "file": "revision/calibration_extra.json",
+   "key": [
+    "papila_per_patient_accuracy",
+    "wilson_ci",
+    0
+   ],
+   "expected": 0.268,
+   "tol": 0.0006
+  },
+  {
+   "section": "Table 4",
+   "name": "width AUC",
+   "file": "revision/shortcut/shortcut.json",
+   "key": [
+    "single_feature_auc",
+    "width"
+   ],
+   "expected": 0.709,
+   "tol": 0.0006
+  },
+  {
+   "section": "Table 4",
+   "name": "FOV fill AUC",
+   "file": "revision/shortcut/shortcut.json",
+   "key": [
+    "single_feature_auc",
+    "fov_fill"
+   ],
+   "expected": 0.741,
+   "tol": 0.0006
+  },
+  {
+   "section": "Table 4",
+   "name": "sharpness AUC (raw, inverse 0.739)",
+   "file": "revision/shortcut/shortcut.json",
+   "key": [
+    "single_feature_auc",
+    "sharpness"
+   ],
+   "expected": 0.261,
+   "tol": 0.0006
+  },
+  {
+   "section": "Table 4",
+   "name": "CV AUC all properties",
+   "file": "revision/shortcut/shortcut.json",
+   "key": [
+    "grouped_cv_auc",
+    "all_features",
+    "mean"
+   ],
+   "expected": 0.961,
+   "tol": 0.0006
+  },
+  {
+   "section": "Table 4",
+   "name": "CV AUC without width",
+   "file": "revision/shortcut/shortcut.json",
+   "key": [
+    "grouped_cv_auc",
+    "all_except_width",
+    "mean"
+   ],
+   "expected": 0.892,
+   "tol": 0.0006
+  },
+  {
+   "section": "Table 4",
+   "name": "test AUC acquisition model",
+   "file": "revision/shortcut/shortcut.json",
+   "key": [
+    "test_acquisition_model",
+    "auc_acquisition_only"
+   ],
+   "expected": 0.966,
+   "tol": 0.0006
+  },
+  {
+   "section": "Sec 4.5",
+   "name": "DeLong p acquisition vs ensemble",
+   "file": "revision/shortcut/shortcut.json",
+   "key": [
+    "test_acquisition_model",
+    "delong_p"
+   ],
+   "expected": 0.61,
+   "tol": 0.006
+  },
+  {
+   "section": "Sec 4.5",
+   "name": "LR chi2 ensemble added",
+   "file": "revision/shortcut/shortcut.json",
+   "key": [
+    "test_acquisition_model",
+    "lr_chi2_ensemble_added_to_acq"
+   ],
+   "expected": 44.1,
+   "tol": 0.06
+  },
+  {
+   "section": "Sec 4.5",
+   "name": "LR chi2 acquisition added",
+   "file": "revision/shortcut/shortcut.json",
+   "key": [
+    "test_acquisition_model",
+    "lr_chi2_acq_added_to_ensemble"
+   ],
+   "expected": 21.1,
+   "tol": 0.06
+  },
+  {
+   "section": "Sec 4.5",
+   "name": "Spearman rho",
+   "file": "revision/shortcut/shortcut.json",
+   "key": [
+    "test_acquisition_model",
+    "spearman_acq_vs_ensemble"
+   ],
+   "expected": 0.57,
+   "tol": 0.006
+  },
+  {
+   "section": "Sec 4.5",
+   "name": "within-stratum AUC",
+   "file": "revision/shortcut/shortcut.json",
+   "key": [
+    "within_stratum_auc",
+    "auc"
+   ],
+   "expected": 0.977,
+   "tol": 0.0006
+  },
+  {
+   "section": "Sec 4.2",
+   "name": "seed 2024 image AUC without patient 150",
+   "file": "revision/shortcut/shortcut.json",
+   "key": [
+    "seed2024_without_largest_patient",
+    "image_without",
+    "auc"
+   ],
+   "expected": 0.894,
+   "tol": 0.0006
+  },
+  {
+   "section": "Table 6",
+   "name": "PAPILA CDR AUC all eyes",
+   "file": "revision/papila_cdr/papila_cdr.json",
+   "key": [
+    "all_eyes",
+    "cdr",
+    "auc"
+   ],
+   "expected": 0.749,
+   "tol": 0.0006
+  },
+  {
+   "section": "Table 6",
+   "name": "PAPILA CDR AUC expert 1",
+   "file": "revision/papila_cdr/papila_cdr.json",
+   "key": [
+    "all_eyes",
+    "cdr_exp1",
+    "auc"
+   ],
+   "expected": 0.748,
+   "tol": 0.0006
+  },
+  {
+   "section": "Table 6",
+   "name": "PAPILA CDR AUC expert 2",
+   "file": "revision/papila_cdr/papila_cdr.json",
+   "key": [
+    "all_eyes",
+    "cdr_exp2",
+    "auc"
+   ],
+   "expected": 0.743,
+   "tol": 0.0006
+  },
+  {
+   "section": "Table 6",
+   "name": "PAPILA CDR inter-expert r",
+   "file": "revision/papila_cdr/papila_cdr.json",
+   "key": [
+    "inter_expert",
+    "pearson_r"
+   ],
+   "expected": 0.954,
+   "tol": 0.0006
+  },
+  {
+   "section": "Table 6",
+   "name": "PAPILA CDR AUC eval set",
+   "file": "revision/papila_cdr/papila_cdr.json",
+   "key": [
+    "fixed_eval_set",
+    "auc_cdr"
+   ],
+   "expected": 0.817,
+   "tol": 0.0006
+  },
+  {
+   "section": "Table 6",
+   "name": "PAPILA CDR eval-set balanced acc (Youden)",
+   "file": "revision/papila_cdr/papila_cdr.json",
+   "key": [
+    "fixed_eval_set",
+    "at_youden_threshold",
+    "balanced_accuracy"
+   ],
+   "expected": 0.782,
+   "tol": 0.0006
+  },
+  {
+   "section": "Sec 4.7",
+   "name": "CDR minus ensemble delta AUC",
+   "file": "revision/papila_cdr/papila_cdr.json",
+   "key": [
+    "all_eyes",
+    "cdr_vs_ensemble",
+    "delta_auc"
+   ],
+   "expected": 0.179,
+   "tol": 0.0006
+  },
+  {
+   "section": "Table 8",
+   "name": "ImageNet block_head_bnfrozen AUC 20%",
+   "file": "revision/imagenet_baseline/summary.csv",
+   "where": {
+    "fraction": 0.2,
+    "mode": "block_head_bnfrozen"
+   },
+   "column": "auc_mean",
+   "agg": "first",
+   "expected": 0.707,
+   "tol": 0.02
+  },
+  {
+   "section": "Table 8",
+   "name": "ImageNet block_head_bnfrozen AUC 35%",
+   "file": "revision/imagenet_baseline/summary.csv",
+   "where": {
+    "fraction": 0.35,
+    "mode": "block_head_bnfrozen"
+   },
+   "column": "auc_mean",
+   "agg": "first",
+   "expected": 0.743,
+   "tol": 0.02
+  },
+  {
+   "section": "Table 8",
+   "name": "ImageNet block_head_bnfrozen AUC 50%",
+   "file": "revision/imagenet_baseline/summary.csv",
+   "where": {
+    "fraction": 0.5,
+    "mode": "block_head_bnfrozen"
+   },
+   "column": "auc_mean",
+   "agg": "first",
+   "expected": 0.782,
+   "tol": 0.02
+  },
+  {
+   "section": "Table 8",
+   "name": "ImageNet head_only AUC 20%",
+   "file": "revision/imagenet_baseline/summary.csv",
+   "where": {
+    "fraction": 0.2,
+    "mode": "head_only"
+   },
+   "column": "auc_mean",
+   "agg": "first",
+   "expected": 0.671,
+   "tol": 0.02
+  },
+  {
+   "section": "Table 8",
+   "name": "ImageNet head_only AUC 35%",
+   "file": "revision/imagenet_baseline/summary.csv",
+   "where": {
+    "fraction": 0.35,
+    "mode": "head_only"
+   },
+   "column": "auc_mean",
+   "agg": "first",
+   "expected": 0.679,
+   "tol": 0.02
+  },
+  {
+   "section": "Table 8",
+   "name": "ImageNet head_only AUC 50%",
+   "file": "revision/imagenet_baseline/summary.csv",
+   "where": {
+    "fraction": 0.5,
+    "mode": "head_only"
+   },
+   "column": "auc_mean",
+   "agg": "first",
+   "expected": 0.704,
+   "tol": 0.02
+  },
+  {
+   "section": "Table 8",
+   "name": "ImageNet block_head_bntrain AUC 20%",
+   "file": "revision/imagenet_baseline/summary.csv",
+   "where": {
+    "fraction": 0.2,
+    "mode": "block_head_bntrain"
+   },
+   "column": "auc_mean",
+   "agg": "first",
+   "expected": 0.646,
+   "tol": 0.02
+  },
+  {
+   "section": "Table 8",
+   "name": "ImageNet block_head_bntrain AUC 35%",
+   "file": "revision/imagenet_baseline/summary.csv",
+   "where": {
+    "fraction": 0.35,
+    "mode": "block_head_bntrain"
+   },
+   "column": "auc_mean",
+   "agg": "first",
+   "expected": 0.704,
+   "tol": 0.02
+  },
+  {
+   "section": "Table 8",
+   "name": "ImageNet block_head_bntrain AUC 50%",
+   "file": "revision/imagenet_baseline/summary.csv",
+   "where": {
+    "fraction": 0.5,
+    "mode": "block_head_bntrain"
+   },
+   "column": "auc_mean",
+   "agg": "first",
+   "expected": 0.715,
+   "tol": 0.02
+  },
+  {
+   "section": "Sec 4.7",
+   "name": "HYGD-ImageNet dAUC, last stage BN frozen",
+   "file": "revision/imagenet_baseline/paired.csv",
+   "where": {
+    "mode": "block_head_bnfrozen"
+   },
+   "column": "mean_delta_auc_hygd_minus_imagenet",
+   "agg": "first",
+   "expected": -0.008,
+   "tol": 0.02
+  },
+  {
+   "section": "Sec 4.7",
+   "name": "HYGD-ImageNet dAUC, head only",
+   "file": "revision/imagenet_baseline/paired.csv",
+   "where": {
+    "mode": "head_only"
+   },
+   "column": "mean_delta_auc_hygd_minus_imagenet",
+   "agg": "first",
+   "expected": 0.027,
+   "tol": 0.02
+  },
+  {
+   "section": "Sec 4.3",
+   "name": "exact duplicate pairs",
+   "file": "revision/duplicates/duplicates.json",
+   "key": [
+    "n_exact_file_pairs"
+   ],
+   "expected": 10,
+   "tol": 0
+  },
+  {
+   "section": "Sec 4.3",
+   "name": "seed 42 pairs crossing dev/test",
+   "file": "revision/duplicates/duplicates.json",
+   "key": [
+    "per_seed",
+    "42",
+    "near_duplicate_pairs_crossing_dev_test"
+   ],
+   "expected": 0,
+   "tol": 0
+  },
+  {
+   "section": "Sec 4.3",
+   "name": "seed 123 pairs crossing dev/test",
+   "file": "revision/duplicates/duplicates.json",
+   "key": [
+    "per_seed",
+    "123",
+    "near_duplicate_pairs_crossing_dev_test"
+   ],
+   "expected": 2,
+   "tol": 0
+  },
+  {
+   "section": "Sec 4.3",
+   "name": "seed 2024 pairs crossing dev/test",
+   "file": "revision/duplicates/duplicates.json",
+   "key": [
+    "per_seed",
+    "2024",
+    "near_duplicate_pairs_crossing_dev_test"
+   ],
+   "expected": 3,
+   "tol": 0
+  },
+  {
+   "section": "Table S5",
+   "name": "all_eyes B_glaucoma_vs_healthy ensemble_no_adaptation AUC",
+   "file": "revision/papila_suspects.json",
+   "key": [
+    "all_eyes",
+    "B_glaucoma_vs_healthy",
+    "ensemble_no_adaptation",
+    "auc"
+   ],
+   "expected": 0.56,
+   "tol": 0.0006
+  },
+  {
+   "section": "Table S5",
+   "name": "all_eyes B_glaucoma_vs_healthy expert_cdr AUC",
+   "file": "revision/papila_suspects.json",
+   "key": [
+    "all_eyes",
+    "B_glaucoma_vs_healthy",
+    "expert_cdr",
+    "auc"
+   ],
+   "expected": 0.808,
+   "tol": 0.0006
+  },
+  {
+   "section": "Table S5",
+   "name": "all_eyes C_suspect_vs_healthy ensemble_no_adaptation AUC",
+   "file": "revision/papila_suspects.json",
+   "key": [
+    "all_eyes",
+    "C_suspect_vs_healthy",
+    "ensemble_no_adaptation",
+    "auc"
+   ],
+   "expected": 0.584,
+   "tol": 0.0006
+  },
+  {
+   "section": "Table S5",
+   "name": "all_eyes C_suspect_vs_healthy expert_cdr AUC",
+   "file": "revision/papila_suspects.json",
+   "key": [
+    "all_eyes",
+    "C_suspect_vs_healthy",
+    "expert_cdr",
+    "auc"
+   ],
+   "expected": 0.674,
+   "tol": 0.0006
+  },
+  {
+   "section": "Table S5",
+   "name": "fixed_eval_set B_glaucoma_vs_healthy ensemble_no_adaptation AUC",
+   "file": "revision/papila_suspects.json",
+   "key": [
+    "fixed_eval_set",
+    "B_glaucoma_vs_healthy",
+    "ensemble_no_adaptation",
+    "auc"
+   ],
+   "expected": 0.501,
+   "tol": 0.0006
+  },
+  {
+   "section": "Table S5",
+   "name": "fixed_eval_set B_glaucoma_vs_healthy expert_cdr AUC",
+   "file": "revision/papila_suspects.json",
+   "key": [
+    "fixed_eval_set",
+    "B_glaucoma_vs_healthy",
+    "expert_cdr",
+    "auc"
+   ],
+   "expected": 0.857,
+   "tol": 0.0006
+  },
+  {
+   "section": "Table 9",
+   "name": "retfound hygd_test_image_auc",
+   "file": "revision/foundation_probe/transfer.json",
+   "key": [
+    "retfound",
+    "hygd_test_image_auc"
+   ],
+   "expected": 0.99,
+   "tol": 0.0006
+  },
+  {
+   "section": "Table 9",
+   "name": "retfound hygd_test_patient_auc",
+   "file": "revision/foundation_probe/transfer.json",
+   "key": [
+    "retfound",
+    "hygd_test_patient_auc"
+   ],
+   "expected": 0.997,
+   "tol": 0.0006
+  },
+  {
+   "section": "Table 9",
+   "name": "retfound origa_auc",
+   "file": "revision/foundation_probe/transfer.json",
+   "key": [
+    "retfound",
+    "origa_auc"
+   ],
+   "expected": 0.642,
+   "tol": 0.0006
+  },
+  {
+   "section": "Table 9",
+   "name": "retfound papila_auc",
+   "file": "revision/foundation_probe/transfer.json",
+   "key": [
+    "retfound",
+    "papila_auc"
+   ],
+   "expected": 0.634,
+   "tol": 0.0006
+  },
+  {
+   "section": "Table 9",
+   "name": "imagenet_r50 hygd_test_image_auc",
+   "file": "revision/foundation_probe/transfer.json",
+   "key": [
+    "imagenet_r50",
+    "hygd_test_image_auc"
+   ],
+   "expected": 0.949,
+   "tol": 0.0006
+  },
+  {
+   "section": "Table 9",
+   "name": "imagenet_r50 hygd_test_patient_auc",
+   "file": "revision/foundation_probe/transfer.json",
+   "key": [
+    "imagenet_r50",
+    "hygd_test_patient_auc"
+   ],
+   "expected": 0.977,
+   "tol": 0.0006
+  },
+  {
+   "section": "Table 9",
+   "name": "imagenet_r50 origa_auc",
+   "file": "revision/foundation_probe/transfer.json",
+   "key": [
+    "imagenet_r50",
+    "origa_auc"
+   ],
+   "expected": 0.584,
+   "tol": 0.0006
+  },
+  {
+   "section": "Table 9",
+   "name": "imagenet_r50 papila_auc",
+   "file": "revision/foundation_probe/transfer.json",
+   "key": [
+    "imagenet_r50",
+    "papila_auc"
+   ],
+   "expected": 0.564,
+   "tol": 0.0006
+  },
+  {
+   "section": "Table 9",
+   "name": "hygd_r50 hygd_test_image_auc",
+   "file": "revision/foundation_probe/transfer.json",
+   "key": [
+    "hygd_r50",
+    "hygd_test_image_auc"
+   ],
+   "expected": 0.959,
+   "tol": 0.0006
+  },
+  {
+   "section": "Table 9",
+   "name": "hygd_r50 hygd_test_patient_auc",
+   "file": "revision/foundation_probe/transfer.json",
+   "key": [
+    "hygd_r50",
+    "hygd_test_patient_auc"
+   ],
+   "expected": 0.978,
+   "tol": 0.0006
+  },
+  {
+   "section": "Table 9",
+   "name": "hygd_r50 origa_auc",
+   "file": "revision/foundation_probe/transfer.json",
+   "key": [
+    "hygd_r50",
+    "origa_auc"
+   ],
+   "expected": 0.452,
+   "tol": 0.0006
+  },
+  {
+   "section": "Table 9",
+   "name": "hygd_r50 papila_auc",
+   "file": "revision/foundation_probe/transfer.json",
+   "key": [
+    "hygd_r50",
+    "papila_auc"
+   ],
+   "expected": 0.507,
+   "tol": 0.0006
+  },
+  {
+   "section": "Table 9",
+   "name": "retfound few-shot AUC 20%",
+   "file": "revision/foundation_probe/fewshot.json",
+   "key": [
+    "summary",
+    {
+     "encoder": "retfound",
+     "fraction": 0.2
+    },
+    "mean"
+   ],
+   "expected": 0.756,
+   "tol": 0.0006
+  },
+  {
+   "section": "Table 9",
+   "name": "retfound few-shot AUC 35%",
+   "file": "revision/foundation_probe/fewshot.json",
+   "key": [
+    "summary",
+    {
+     "encoder": "retfound",
+     "fraction": 0.35
+    },
+    "mean"
+   ],
+   "expected": 0.751,
+   "tol": 0.0006
+  },
+  {
+   "section": "Table 9",
+   "name": "retfound few-shot AUC 50%",
+   "file": "revision/foundation_probe/fewshot.json",
+   "key": [
+    "summary",
+    {
+     "encoder": "retfound",
+     "fraction": 0.5
+    },
+    "mean"
+   ],
+   "expected": 0.838,
+   "tol": 0.0006
+  },
+  {
+   "section": "Table 9",
+   "name": "imagenet_r50 few-shot AUC 20%",
+   "file": "revision/foundation_probe/fewshot.json",
+   "key": [
+    "summary",
+    {
+     "encoder": "imagenet_r50",
+     "fraction": 0.2
+    },
+    "mean"
+   ],
+   "expected": 0.692,
+   "tol": 0.0006
+  },
+  {
+   "section": "Table 9",
+   "name": "imagenet_r50 few-shot AUC 35%",
+   "file": "revision/foundation_probe/fewshot.json",
+   "key": [
+    "summary",
+    {
+     "encoder": "imagenet_r50",
+     "fraction": 0.35
+    },
+    "mean"
+   ],
+   "expected": 0.691,
+   "tol": 0.0006
+  },
+  {
+   "section": "Table 9",
+   "name": "imagenet_r50 few-shot AUC 50%",
+   "file": "revision/foundation_probe/fewshot.json",
+   "key": [
+    "summary",
+    {
+     "encoder": "imagenet_r50",
+     "fraction": 0.5
+    },
+    "mean"
+   ],
+   "expected": 0.713,
+   "tol": 0.0006
+  },
+  {
+   "section": "Table 9",
+   "name": "hygd_r50 few-shot AUC 20%",
+   "file": "revision/foundation_probe/fewshot.json",
+   "key": [
+    "summary",
+    {
+     "encoder": "hygd_r50",
+     "fraction": 0.2
+    },
+    "mean"
+   ],
+   "expected": 0.714,
+   "tol": 0.0006
+  },
+  {
+   "section": "Table 9",
+   "name": "hygd_r50 few-shot AUC 35%",
+   "file": "revision/foundation_probe/fewshot.json",
+   "key": [
+    "summary",
+    {
+     "encoder": "hygd_r50",
+     "fraction": 0.35
+    },
+    "mean"
+   ],
+   "expected": 0.742,
+   "tol": 0.0006
+  },
+  {
+   "section": "Table 9",
+   "name": "hygd_r50 few-shot AUC 50%",
+   "file": "revision/foundation_probe/fewshot.json",
+   "key": [
+    "summary",
+    {
+     "encoder": "hygd_r50",
+     "fraction": 0.5
+    },
+    "mean"
+   ],
+   "expected": 0.765,
+   "tol": 0.0006
+  },
+  {
+   "section": "Sec 4.7",
+   "name": "retfound_minus_imagenet_r50 mean dAUC",
+   "file": "revision/foundation_probe/fewshot.json",
+   "key": [
+    "paired",
+    "retfound_minus_imagenet_r50",
+    "mean_delta_auc"
+   ],
+   "expected": 0.083,
+   "tol": 0.0006
+  },
+  {
+   "section": "Sec 4.7",
+   "name": "retfound_minus_hygd_r50 mean dAUC",
+   "file": "revision/foundation_probe/fewshot.json",
+   "key": [
+    "paired",
+    "retfound_minus_hygd_r50",
+    "mean_delta_auc"
+   ],
+   "expected": 0.041,
+   "tol": 0.0006
+  },
+  {
+   "section": "Sec 4.7",
+   "name": "hygd_r50_minus_imagenet_r50 mean dAUC",
+   "file": "revision/foundation_probe/fewshot.json",
+   "key": [
+    "paired",
+    "hygd_r50_minus_imagenet_r50",
+    "mean_delta_auc"
+   ],
+   "expected": 0.042,
+   "tol": 0.0006
+  }
+ ]
+}

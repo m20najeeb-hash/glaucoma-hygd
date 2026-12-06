@@ -1,0 +1,12 @@
+{
+  "expert_column": "ExpCDR",
+  "n": 650,
+  "pearson_r": 0.9999999691665945,
+  "mean_abs_diff": 2.5204294011541944e-05,
+  "auc_mask_cdr": 0.8276773364947639,
+  "auc_label_file_cdr": 0.8276526378186129,
+  "eye_counts": {
+    "OD": 327,
+    "OS": 323
+  }
+}

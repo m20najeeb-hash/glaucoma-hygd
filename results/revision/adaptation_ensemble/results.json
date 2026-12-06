@@ -1,0 +1,83 @@
+{
+  "mode": "block_head_bnfrozen",
+  "members": [
+    "efficientnet_b3_fold0",
+    "efficientnet_b3_fold1",
+    "efficientnet_b3_fold2",
+    "efficientnet_b3_fold3",
+    "efficientnet_b3_fold4",
+    "resnet50_fold0",
+    "resnet50_fold1",
+    "resnet50_fold2",
+    "resnet50_fold3",
+    "resnet50_fold4"
+  ],
+  "n_eval_eyes": 196,
+  "zero_shot_ensemble_auc": 0.5610795454545454,
+  "ensemble": {
+    "hygd": {
+      "0.2": {
+        "auc_mean": 0.7414772727272727,
+        "auc_sd": 0.022013544952257668,
+        "bal_acc_mean": 0.6853693181818181
+      },
+      "0.35": {
+        "auc_mean": 0.76953125,
+        "auc_sd": 0.013983593652023164,
+        "bal_acc_mean": 0.6894412878787879
+      },
+      "0.5": {
+        "auc_mean": 0.8051609848484848,
+        "auc_sd": 0.009316799515218946,
+        "bal_acc_mean": 0.7355113636363637
+      }
+    },
+    "imagenet": {
+      "0.2": {
+        "auc_mean": 0.7789535984848485,
+        "auc_sd": 0.018338485975785905,
+        "bal_acc_mean": 0.7178030303030303
+      },
+      "0.35": {
+        "auc_mean": 0.7751893939393938,
+        "auc_sd": 0.026285126598409606,
+        "bal_acc_mean": 0.7118844696969697
+      },
+      "0.5": {
+        "auc_mean": 0.7953598484848484,
+        "auc_sd": 0.015046745815066447,
+        "bal_acc_mean": 0.7228693181818181
+      }
+    }
+  },
+  "members_mean": {
+    "hygd": {
+      "0.2": {
+        "auc_mean": 0.7061126893939393,
+        "auc_sd_over_members": 0.04869227853805796
+      },
+      "0.35": {
+        "auc_mean": 0.7402012310606061,
+        "auc_sd_over_members": 0.02196233849601264
+      },
+      "0.5": {
+        "auc_mean": 0.779453125,
+        "auc_sd_over_members": 0.014684891047900862
+      }
+    },
+    "imagenet": {
+      "0.2": {
+        "auc_mean": 0.7392424242424243,
+        "auc_sd_over_members": 0.03528857972134985
+      },
+      "0.35": {
+        "auc_mean": 0.755764678030303,
+        "auc_sd_over_members": 0.010875973480510313
+      },
+      "0.5": {
+        "auc_mean": 0.7822750946969697,
+        "auc_sd_over_members": 0.0039369544652009605
+      }
+    }
+  }
+}

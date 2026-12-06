@@ -1,0 +1,16 @@
+PAPILA zero-shot per eye (threshold=0.4341)
+
+AUC: 0.5706 (95% CI 0.5110-0.6265)
+Accuracy: 0.3012 (95% CI 0.2623-0.3422)
+Sensitivity: 0.9484 (Wilson 95% CI 0.9015-0.9736)
+Specificity: 0.0000 (Wilson 95% CI 0.0000-0.0114)
+MCC: -0.1892
+
+              precision    recall  f1-score   support
+
+        GON-     0.0000    0.0000    0.0000       333
+        GON+     0.3063    0.9484    0.4630       155
+
+    accuracy                         0.3012       488
+   macro avg     0.1531    0.4742    0.2315       488
+weighted avg     0.0973    0.3012    0.1471       488

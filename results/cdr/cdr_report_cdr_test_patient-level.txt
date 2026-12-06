@@ -1,0 +1,10 @@
+CDR Test patient-level (threshold=0.1186)
+
+              precision    recall  f1-score   support
+
+        GON-     0.3462    0.8571    0.4932        21
+        GON+     0.5000    0.0811    0.1395        37
+
+    accuracy                         0.3621        58
+   macro avg     0.4231    0.4691    0.3163        58
+weighted avg     0.4443    0.3621    0.2676        58

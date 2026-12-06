@@ -1,0 +1,126 @@
+{
+  "features": [
+    "width",
+    "file_kb",
+    "mean_r",
+    "mean_g",
+    "mean_b",
+    "sd_g",
+    "sharpness",
+    "fov_fill"
+  ],
+  "hygd_trained": {
+    "hygd_test": {
+      "auc": 0.9664003759398497,
+      "ci": [
+        0.9327565097779803,
+        0.9923864328735652
+      ]
+    },
+    "origa_dev_model": {
+      "auc": 0.5,
+      "ci": [
+        0.5,
+        0.5
+      ]
+    },
+    "origa_all_hygd_model": {
+      "auc": 0.5,
+      "ci": [
+        0.5,
+        0.5
+      ]
+    },
+    "papila_dev_model": {
+      "auc": 0.5,
+      "ci": [
+        0.5,
+        0.5
+      ]
+    },
+    "papila_all_hygd_model": {
+      "auc": 0.5,
+      "ci": [
+        0.5,
+        0.5
+      ]
+    },
+    "origa_within_dataset_standardized": {
+      "auc": 0.6003383718632681,
+      "ci": [
+        0.5512336395037687,
+        0.6471570064211201
+      ]
+    },
+    "papila_within_dataset_standardized": {
+      "auc": 0.7325583648164292,
+      "ci": [
+        0.6704373504811219,
+        0.7913463034114998
+      ]
+    }
+  },
+  "within_external_cv_auc": {
+    "origa": {
+      "mean": 0.6093459790555226,
+      "sd": 0.012951608152428273,
+      "features_used": [
+        "width",
+        "file_kb",
+        "mean_r",
+        "mean_g",
+        "mean_b",
+        "sd_g",
+        "sharpness",
+        "fov_fill"
+      ]
+    },
+    "papila": {
+      "mean": 0.8149723917465854,
+      "sd": 0.005964605617250329,
+      "features_used": [
+        "file_kb",
+        "mean_r",
+        "mean_g",
+        "mean_b",
+        "sd_g",
+        "sharpness",
+        "fov_fill"
+      ]
+    }
+  },
+  "smd_vs_hygd": {
+    "origa": {
+      "width": 14.141606635282066,
+      "file_kb": 1.893903723051923,
+      "mean_r": 2.135515206669176,
+      "mean_g": 3.4594473048093843,
+      "mean_b": 1.1767646646542511,
+      "sd_g": 1.0743044108350344,
+      "sharpness": 1.7225189203984328,
+      "fov_fill": 9.906440344903583
+    },
+    "papila": {
+      "width": 51.97802787790847,
+      "file_kb": 3.190761607682869,
+      "mean_r": 0.2515513205296063,
+      "mean_g": -0.7676570593454332,
+      "mean_b": -1.3216327501321186,
+      "sd_g": -1.0599976158418272,
+      "sharpness": 0.5022002125605135,
+      "fov_fill": 1.269871162951339
+    }
+  },
+  "spearman_with_ensemble": {
+    "origa": {
+      "rho": 0.10392059553349876,
+      "n": 650,
+      "model": "within-dataset standardized"
+    },
+    "papila": {
+      "rho": 0.3367143436272586,
+      "n": 488,
+      "model": "within-dataset standardized"
+    }
+  }
+}

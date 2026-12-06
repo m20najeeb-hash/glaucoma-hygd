@@ -1,0 +1,20 @@
+[
+  {
+    "quality_bucket": "2-4 (poor)",
+    "n": 8,
+    "accuracy": 0.875,
+    "auc": 1.0
+  },
+  {
+    "quality_bucket": "4-6 (fair)",
+    "n": 48,
+    "accuracy": 0.9791666666666666,
+    "auc": 0.9915966386554622
+  },
+  {
+    "quality_bucket": "6-8 (good)",
+    "n": 93,
+    "accuracy": 0.8924731182795699,
+    "auc": 0.9539052496798975
+  }
+]

@@ -1,0 +1,111 @@
+{
+  "summary": [
+    {
+      "encoder": "dinov2_vitl14",
+      "fraction": 0.2,
+      "mean": 0.7021780303030303,
+      "std": 0.05311261019552585
+    },
+    {
+      "encoder": "dinov2_vitl14",
+      "fraction": 0.35,
+      "mean": 0.7208333333333333,
+      "std": 0.013812099629095381
+    },
+    {
+      "encoder": "dinov2_vitl14",
+      "fraction": 0.5,
+      "mean": 0.7303740530303029,
+      "std": 0.012488415326688667
+    },
+    {
+      "encoder": "hygd_r50",
+      "fraction": 0.2,
+      "mean": 0.7144649621212121,
+      "std": 0.04504988131372344
+    },
+    {
+      "encoder": "hygd_r50",
+      "fraction": 0.35,
+      "mean": 0.7417140151515151,
+      "std": 0.07354973142551235
+    },
+    {
+      "encoder": "hygd_r50",
+      "fraction": 0.5,
+      "mean": 0.7650804924242424,
+      "std": 0.028717719679299498
+    },
+    {
+      "encoder": "imagenet_r50",
+      "fraction": 0.2,
+      "mean": 0.692376893939394,
+      "std": 0.03421618118112166
+    },
+    {
+      "encoder": "imagenet_r50",
+      "fraction": 0.35,
+      "mean": 0.6909801136363637,
+      "std": 0.020584273898992565
+    },
+    {
+      "encoder": "imagenet_r50",
+      "fraction": 0.5,
+      "mean": 0.713186553030303,
+      "std": 0.01280134173840616
+    },
+    {
+      "encoder": "retfound",
+      "fraction": 0.2,
+      "mean": 0.7564393939393939,
+      "std": 0.06819140434307368
+    },
+    {
+      "encoder": "retfound",
+      "fraction": 0.35,
+      "mean": 0.7509943181818182,
+      "std": 0.07501124031274245
+    },
+    {
+      "encoder": "retfound",
+      "fraction": 0.5,
+      "mean": 0.8380208333333334,
+      "std": 0.01715517023135033
+    },
+    {
+      "encoder": "vit_l_in21k",
+      "fraction": 0.2,
+      "mean": 0.6972537878787879,
+      "std": 0.05227141916868966
+    },
+    {
+      "encoder": "vit_l_in21k",
+      "fraction": 0.35,
+      "mean": 0.7034564393939394,
+      "std": 0.04922815218309362
+    },
+    {
+      "encoder": "vit_l_in21k",
+      "fraction": 0.5,
+      "mean": 0.7303267045454545,
+      "std": 0.05098938031349491
+    }
+  ],
+  "paired": {
+    "retfound_minus_dinov2_vitl14": {
+      "mean_delta_auc": 0.06402304292929294,
+      "n_higher": 11,
+      "n": 15
+    },
+    "retfound_minus_vit_l_in21k": {
+      "mean_delta_auc": 0.07147253787878786,
+      "n_higher": 14,
+      "n": 15
+    },
+    "dinov2_vitl14_minus_imagenet_r50": {
+      "mean_delta_auc": 0.018947285353535324,
+      "n_higher": 10,
+      "n": 15
+    }
+  }
+}

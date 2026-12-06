@@ -1,0 +1,10 @@
+CDR Dev image-level (threshold=0.1186)
+
+              precision    recall  f1-score   support
+
+        GON-     0.2888    0.9255    0.4402       161
+        GON+     0.8519    0.1583    0.2669       436
+
+    accuracy                         0.3652       597
+   macro avg     0.5703    0.5419    0.3536       597
+weighted avg     0.7000    0.3652    0.3136       597

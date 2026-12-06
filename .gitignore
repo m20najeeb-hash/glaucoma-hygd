@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pth
+*.pt
+*.ckpt
+data/
+datasets/
+output2/checkpoints/
+*.zip
+*.rar
+.env
+*.npz
+results/revision/duplicates/*.png

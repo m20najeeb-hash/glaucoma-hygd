@@ -1,0 +1,278 @@
+section,check,expected,reproduced,status
+Table 1,image threshold (OOF-calibrated),0.4341,0.4341,PASS
+Table 1,patient threshold (OOF-calibrated),0.4694,0.4694,PASS
+Table 1,test images,150.0,150.0,PASS
+Table 1,test patients,58.0,58.0,PASS
+Table 1,image dev OOF auc,0.954,0.9535,PASS
+Table 1,image dev OOF accuracy,0.925,0.9246,PASS
+Table 1,image dev OOF sensitivity,0.952,0.9518,PASS
+Table 1,image dev OOF specificity,0.851,0.8509,PASS
+Table 1,image dev OOF mcc,0.808,0.8076,PASS
+Table 1,image dev OOF AUC CI low,0.931,0.9308,PASS
+Table 1,image dev OOF AUC CI high,0.972,0.9722,PASS
+Table 1,patient dev OOF auc,0.975,0.975,PASS
+Table 1,patient dev OOF accuracy,0.948,0.9478,PASS
+Table 1,patient dev OOF sensitivity,0.953,0.953,PASS
+Table 1,patient dev OOF specificity,0.938,0.9383,PASS
+Table 1,patient dev OOF mcc,0.887,0.8865,PASS
+Table 1,patient dev OOF AUC CI low,0.952,0.952,PASS
+Table 1,patient dev OOF AUC CI high,0.992,0.9916,PASS
+Table 1,image test auc,0.976,0.9756,PASS
+Table 1,image test accuracy,0.96,0.96,PASS
+Table 1,image test sensitivity,0.991,0.9911,PASS
+Table 1,image test specificity,0.868,0.8684,PASS
+Table 1,image test mcc,0.893,0.8928,PASS
+Table 1,image test AUC CI low,0.942,0.9424,PASS
+Table 1,image test AUC CI high,0.997,0.9974,PASS
+Table 1,patient test auc,0.977,0.9768,PASS
+Table 1,patient test accuracy,0.983,0.9828,PASS
+Table 1,patient test sensitivity,1.0,1.0,PASS
+Table 1,patient test specificity,0.952,0.9524,PASS
+Table 1,patient test mcc,0.963,0.963,PASS
+Table 1,patient test AUC CI low,0.917,0.9172,PASS
+Table 1,patient test AUC CI high,1.0,1.0,PASS
+Table 1,test patient specificity Wilson low,0.773,0.7733,PASS
+Table 1,test patient sensitivity Wilson low,0.906,0.9059,PASS
+Sec 4.1,clustered CI image auc low,0.935,0.9353,PASS
+Sec 4.1,clustered CI image auc high,1.0,0.9995,PASS
+Sec 4.1,clustered CI image accuracy low,0.919,0.9194,PASS
+Sec 4.1,clustered CI image accuracy high,0.993,0.9928,PASS
+Sec 4.1,clustered CI image sensitivity low,0.97,0.9703,PASS
+Sec 4.1,clustered CI image sensitivity high,1.0,1.0,PASS
+Sec 4.1,clustered CI image specificity low,0.742,0.7419,PASS
+Sec 4.1,clustered CI image specificity high,0.976,0.9756,PASS
+Sec 4.1,clustered CI image mcc low,0.795,0.7953,PASS
+Sec 4.1,clustered CI image mcc high,0.979,0.979,PASS
+Table 2,auc image seed 42,0.976,0.9756,PASS
+Table 2,auc patient seed 42,0.977,0.9768,PASS
+Table 2,auc image seed 123,0.971,0.9708,PASS
+Table 2,auc patient seed 123,0.996,0.9961,PASS
+Table 2,auc image seed 2024,0.899,0.8988,PASS
+Table 2,auc patient seed 2024,0.934,0.9344,PASS
+Table 2,auc image mean,0.948,0.9484,PASS
+Table 2,auc image SD,0.043,0.043,PASS
+Table 2,auc patient mean,0.969,0.9691,PASS
+Table 2,auc patient SD,0.032,0.0316,PASS
+Table 2,accuracy image seed 42,0.96,0.96,PASS
+Table 2,accuracy patient seed 42,0.983,0.9828,PASS
+Table 2,accuracy image seed 123,0.92,0.9195,PASS
+Table 2,accuracy patient seed 123,0.948,0.9483,PASS
+Table 2,accuracy image seed 2024,0.898,0.8976,PASS
+Table 2,accuracy patient seed 2024,0.879,0.8793,PASS
+Table 2,accuracy image mean,0.926,0.9257,PASS
+Table 2,accuracy image SD,0.032,0.0317,PASS
+Table 2,accuracy patient mean,0.937,0.9368,PASS
+Table 2,accuracy patient SD,0.053,0.0527,PASS
+Table 2,mcc image seed 42,0.893,0.8928,PASS
+Table 2,mcc patient seed 42,0.963,0.963,PASS
+Table 2,mcc image seed 123,0.813,0.8133,PASS
+Table 2,mcc patient seed 123,0.89,0.8898,PASS
+Table 2,mcc image seed 2024,0.714,0.7136,PASS
+Table 2,mcc patient seed 2024,0.737,0.7365,PASS
+Table 2,mcc image mean,0.807,0.8066,PASS
+Table 2,mcc image SD,0.09,0.0898,PASS
+Table 2,mcc patient mean,0.863,0.8631,PASS
+Table 2,mcc patient SD,0.116,0.1155,PASS
+Table 2,test images per seed (123),149.0,149.0,PASS
+Table 2,test images per seed (2024),166.0,166.0,PASS
+Table 3a,single_resnet50 AUC,0.97,0.9704,PASS
+Table 3a,single_resnet50 accuracy@0.5,0.913,0.9133,PASS
+Table 3a,single_effb3 AUC,0.96,0.9598,PASS
+Table 3a,single_effb3 accuracy@0.5,0.94,0.94,PASS
+Table 3a,resnet50_ens AUC,0.975,0.9751,PASS
+Table 3a,resnet50_ens accuracy@0.5,0.913,0.9133,PASS
+Table 3a,effb3_ens AUC,0.973,0.973,PASS
+Table 3a,effb3_ens accuracy@0.5,0.947,0.9467,PASS
+Table 3a,ensemble AUC,0.976,0.9756,PASS
+Table 3a,ensemble accuracy@0.5,0.947,0.9467,PASS
+Table 3a,DeLong p single_resnet50 vs ensemble,0.207,0.2066,PASS
+Table 3a,DeLong p single_effb3 vs ensemble,0.167,0.1668,PASS
+Table 3a,DeLong p resnet50_ens vs effb3_ens,0.742,0.7419,PASS
+Table 3b,baseline_no_mixup_no_dr AUC (paper range starts 0.96),0.96,,MISSING
+Table 3b,mixup_only AUC (paper range starts 0.96),0.96,,MISSING
+Table 3b,domain_rand_only AUC (paper range starts 0.965),0.965,,MISSING
+Table 3b,mixup_plus_domain_rand AUC (paper range starts 0.973),0.973,,MISSING
+Table 4,quality 2-4 (poor) n,11.0,11.0,PASS
+Table 4,quality 2-4 (poor) accuracy,0.727,0.7273,PASS
+Table 4,quality 4-6 (fair) n,63.0,63.0,PASS
+Table 4,quality 4-6 (fair) accuracy,0.968,0.9683,PASS
+Table 4,quality 6-8 (good) n,76.0,76.0,PASS
+Table 4,quality 6-8 (good) accuracy,0.961,0.9605,PASS
+Table 4,quality 4-6 AUC,0.973,0.9734,PASS
+Table 4,quality 6-8 AUC,0.987,0.9866,PASS
+Table 5,papila_per_eye auc,0.571,0.5706,PASS
+Table 5,papila_per_eye accuracy,0.301,0.3012,PASS
+Table 5,papila_per_eye sensitivity,0.948,0.9484,PASS
+Table 5,papila_per_eye specificity,0.0,0.0,PASS
+Table 5,papila_per_eye mcc,-0.189,-0.1892,PASS
+Table 5,papila_per_eye AUC CI low,0.511,0.511,PASS
+Table 5,papila_per_eye AUC CI high,0.627,0.6265,PASS
+Table 5,origa auc,0.564,0.5639,PASS
+Table 5,origa accuracy,0.279,0.2785,PASS
+Table 5,origa sensitivity,0.946,0.9464,PASS
+Table 5,origa specificity,0.046,0.0456,PASS
+Table 5,origa mcc,-0.016,-0.0163,PASS
+Table 5,origa AUC CI low,0.51,0.5102,PASS
+Table 5,origa AUC CI high,0.612,0.6117,PASS
+Table 5,papila_per_patient auc,0.574,0.5737,PASS
+Table 5,papila_per_patient accuracy,0.324,0.3238,PASS
+Table 5,papila_per_patient sensitivity,0.975,0.9753,PASS
+Table 5,papila_per_patient specificity,0.0,0.0,PASS
+Table 5,papila_per_patient mcc,-0.129,-0.129,PASS
+Table 5,papila_per_patient AUC CI low,0.493,0.493,PASS
+Table 5,papila_per_patient AUC CI high,0.657,0.6571,PASS
+Table 6,PAPILA zero_shot auc,0.572,0.5721,PASS
+Table 6,PAPILA zero_shot sens,0.955,0.9548,PASS
+Table 6,PAPILA zero_shot spec,0.0,0.0,PASS
+Table 6,PAPILA zero_shot mcc,-0.177,-0.1768,PASS
+Table 6,PAPILA zero_shot brier,0.312,0.3122,PASS
+Table 6,PAPILA zero_shot ece,0.323,0.3235,PASS
+Table 6,PAPILA adabn auc,0.524,0.5243,PASS
+Table 6,PAPILA adabn sens,0.923,0.9226,PASS
+Table 6,PAPILA adabn spec,0.018,0.018,PASS
+Table 6,PAPILA adabn mcc,-0.147,-0.1467,PASS
+Table 6,PAPILA adabn brier,0.284,0.2837,PASS
+Table 6,PAPILA adabn ece,0.271,0.2713,PASS
+Table 6,PAPILA DeLong p,0.01,0.01,PASS
+Table 6,ORIGA zero_shot auc,0.562,0.5622,PASS
+Table 6,ORIGA zero_shot sens,0.946,0.9464,PASS
+Table 6,ORIGA zero_shot spec,0.046,0.0456,PASS
+Table 6,ORIGA zero_shot mcc,-0.016,-0.0163,PASS
+Table 6,ORIGA zero_shot brier,0.314,0.3136,PASS
+Table 6,ORIGA zero_shot ece,0.35,0.3502,PASS
+Table 6,ORIGA adabn auc,0.548,0.5484,PASS
+Table 6,ORIGA adabn sens,0.94,0.9405,PASS
+Table 6,ORIGA adabn spec,0.091,0.0913,PASS
+Table 6,ORIGA adabn mcc,0.05,0.0504,PASS
+Table 6,ORIGA adabn brier,0.287,0.287,PASS
+Table 6,ORIGA adabn ece,0.308,0.3085,PASS
+Table 6,ORIGA DeLong p,0.373,0.3732,PASS
+Table 7,"bn_only AUC mean, 20%",0.508,0.5078,PASS
+Table 7,"bn_only AUC mean, 35%",0.504,0.5039,PASS
+Table 7,"bn_only AUC mean, 50%",0.503,0.5028,PASS
+Table 7,"head_only AUC mean, 20%",0.669,0.6687,PASS
+Table 7,"head_only AUC mean, 35%",0.718,0.7183,PASS
+Table 7,"head_only AUC mean, 50%",0.749,0.7487,PASS
+Table 7,"block_head_bnfrozen AUC mean, 20%",0.674,0.6736,PASS
+Table 7,"block_head_bnfrozen AUC mean, 35%",0.752,0.7519,PASS
+Table 7,"block_head_bnfrozen AUC mean, 50%",0.782,0.7821,PASS
+Table 7,"block_head_bntrain AUC mean, 20%",0.62,0.6204,PASS
+Table 7,"block_head_bntrain AUC mean, 35%",0.673,0.6733,PASS
+Table 7,"block_head_bntrain AUC mean, 50%",0.708,0.708,PASS
+Table 7,"head_only balanced acc, 50%",0.687,0.6871,PASS
+Table 7,"head_only ECE, 50%",0.142,0.1423,PASS
+Table 7,"block_head_bnfrozen balanced acc, 50%",0.715,0.7149,PASS
+Table 7,"block_head_bnfrozen ECE, 50%",0.127,0.1271,PASS
+Table 7,"block_head_bntrain balanced acc, 50%",0.646,0.6458,PASS
+Table 7,"block_head_bntrain ECE, 50%",0.146,0.1459,PASS
+Table 8,ORIGA expert-mask CDR pooled AUC,0.828,0.8277,PASS
+Sec 3.9,"ORIGA mask CDR vs label-file CDR, Pearson r",1.0,1.0,PASS
+Sec 5.3,HYGD heuristic CDR test AUC,0.42,0.4162,PASS
+Table 9,hygd_test_image brier,0.106,0.1063,PASS
+Table 9,hygd_test_image ece,0.253,0.2532,PASS
+Table 9,hygd_test_image brier_prevalence_only,0.189,0.1892,PASS
+Table 9,hygd_test_patient brier,0.104,0.1036,PASS
+Table 9,hygd_test_patient ece,0.267,0.2667,PASS
+Table 9,hygd_test_patient brier_prevalence_only,0.231,0.231,PASS
+Table 9,papila_per_eye brier,0.312,0.3124,PASS
+Table 9,papila_per_eye ece,0.323,0.3234,PASS
+Table 9,papila_per_eye brier_prevalence_only,0.217,0.2167,PASS
+Table 9,origa brier,0.313,0.3133,PASS
+Table 9,origa ece,0.35,0.3499,PASS
+Table 9,origa brier_prevalence_only,0.192,0.1917,PASS
+Sec 3.1,n_images,747.0,747.0,PASS
+Sec 3.1,n_patients,288.0,288.0,PASS
+Sec 3.1,n_gon_pos,548.0,548.0,PASS
+Sec 3.1,n_gon_neg,199.0,199.0,PASS
+Sec 3.1,images_per_patient_max,14.0,14.0,PASS
+Sec 3.1,images per patient mean,2.59,2.5938,PASS
+Sec 3.1,quality min,2.04,2.04,PASS
+Sec 3.1,quality max,7.69,7.69,PASS
+Sec 3.1,quality mean,5.9,5.9043,PASS
+Sec 3.1,quality SD,1.01,1.0072,PASS
+Sec 4.2,seed 42 max images of one test patient,8.0,8.0,PASS
+Sec 4.2,seed 2024 max images of one test patient,14.0,14.0,PASS
+Sec 4.1,test GON- images (seed 42),38.0,38.0,PASS
+Sec 4.1,test GON- patients (seed 42),21.0,21.0,PASS
+Sec 4.5,width 1850-1899 px n,489.0,489.0,PASS
+Sec 4.5,width 1850-1899 px GON+ %,60.9,60.9407,PASS
+Sec 4.5,width 1900-1949 px n,237.0,237.0,PASS
+Sec 4.5,width 1900-1949 px GON+ %,96.6,96.6245,PASS
+Sec 4.5,width >= 1950 px n,21.0,21.0,PASS
+Sec 4.5,width >= 1950 px GON+ %,100.0,100.0,PASS
+Table 9,HYGD image calib. slope,4.44,4.4371,PASS
+Table 9,HYGD image calib. intercept,0.86,0.8591,PASS
+Table 9,HYGD patient calib. slope,5.11,5.1059,PASS
+Table 9,ORIGA calib. slope,0.46,0.4561,PASS
+Table 9,PAPILA calib. slope,0.24,0.235,PASS
+Table 9,HYGD image ECE equal-mass,0.256,0.2564,PASS
+Table 9,HYGD image ECE after Platt,0.051,0.0509,PASS
+Table 9,ORIGA ECE after Platt,0.631,0.6311,PASS
+Table 9,PAPILA ECE after Platt,0.615,0.615,PASS
+Table 5,PAPILA per-eye clustered AUC CI low,0.499,0.4993,PASS
+Table 5,PAPILA per-eye clustered AUC CI high,0.646,0.6457,PASS
+Table 5,PAPILA per-patient accuracy Wilson low,0.268,0.2682,PASS
+Table 4,width AUC,0.709,0.7088,PASS
+Table 4,FOV fill AUC,0.741,0.7414,PASS
+Table 4,"sharpness AUC (raw, inverse 0.739)",0.261,0.2612,PASS
+Table 4,CV AUC all properties,0.961,0.961,PASS
+Table 4,CV AUC without width,0.892,0.8923,PASS
+Table 4,test AUC acquisition model,0.966,0.9657,PASS
+Sec 4.5,DeLong p acquisition vs ensemble,0.61,0.6088,PASS
+Sec 4.5,LR chi2 ensemble added,44.1,44.0593,PASS
+Sec 4.5,LR chi2 acquisition added,21.1,21.1159,PASS
+Sec 4.5,Spearman rho,0.57,0.5706,PASS
+Sec 4.5,within-stratum AUC,0.977,0.9769,PASS
+Sec 4.2,seed 2024 image AUC without patient 150,0.894,0.8935,PASS
+Table 6,PAPILA CDR AUC all eyes,0.749,0.7492,PASS
+Table 6,PAPILA CDR AUC expert 1,0.748,0.7485,PASS
+Table 6,PAPILA CDR AUC expert 2,0.743,0.7428,PASS
+Table 6,PAPILA CDR inter-expert r,0.954,0.9535,PASS
+Table 6,PAPILA CDR AUC eval set,0.817,0.8171,PASS
+Table 6,PAPILA CDR eval-set balanced acc (Youden),0.782,0.7822,PASS
+Sec 4.7,CDR minus ensemble delta AUC,0.179,0.1786,PASS
+Table 8,ImageNet block_head_bnfrozen AUC 20%,0.707,0.7073,PASS
+Table 8,ImageNet block_head_bnfrozen AUC 35%,0.743,0.7431,PASS
+Table 8,ImageNet block_head_bnfrozen AUC 50%,0.782,0.782,PASS
+Table 8,ImageNet head_only AUC 20%,0.671,0.6713,PASS
+Table 8,ImageNet head_only AUC 35%,0.679,0.6788,PASS
+Table 8,ImageNet head_only AUC 50%,0.704,0.704,PASS
+Table 8,ImageNet block_head_bntrain AUC 20%,0.646,0.6464,PASS
+Table 8,ImageNet block_head_bntrain AUC 35%,0.704,0.7041,PASS
+Table 8,ImageNet block_head_bntrain AUC 50%,0.715,0.7145,PASS
+Sec 4.7,"HYGD-ImageNet dAUC, last stage BN frozen",-0.008,-0.0083,PASS
+Sec 4.7,"HYGD-ImageNet dAUC, head only",0.027,0.0271,PASS
+Sec 4.3,exact duplicate pairs,10.0,10.0,PASS
+Sec 4.3,seed 42 pairs crossing dev/test,0.0,0.0,PASS
+Sec 4.3,seed 123 pairs crossing dev/test,2.0,2.0,PASS
+Sec 4.3,seed 2024 pairs crossing dev/test,3.0,3.0,PASS
+Table S5,all_eyes B_glaucoma_vs_healthy ensemble_no_adaptation AUC,0.56,0.5605,PASS
+Table S5,all_eyes B_glaucoma_vs_healthy expert_cdr AUC,0.808,0.8081,PASS
+Table S5,all_eyes C_suspect_vs_healthy ensemble_no_adaptation AUC,0.584,0.5836,PASS
+Table S5,all_eyes C_suspect_vs_healthy expert_cdr AUC,0.674,0.6738,PASS
+Table S5,fixed_eval_set B_glaucoma_vs_healthy ensemble_no_adaptation AUC,0.501,0.5008,PASS
+Table S5,fixed_eval_set B_glaucoma_vs_healthy expert_cdr AUC,0.857,0.8567,PASS
+Table 9,retfound hygd_test_image_auc,0.99,0.9897,PASS
+Table 9,retfound hygd_test_patient_auc,0.997,0.9974,PASS
+Table 9,retfound origa_auc,0.642,0.642,PASS
+Table 9,retfound papila_auc,0.634,0.6345,PASS
+Table 9,imagenet_r50 hygd_test_image_auc,0.949,0.9488,PASS
+Table 9,imagenet_r50 hygd_test_patient_auc,0.977,0.9768,PASS
+Table 9,imagenet_r50 origa_auc,0.584,0.5837,PASS
+Table 9,imagenet_r50 papila_auc,0.564,0.5644,PASS
+Table 9,hygd_r50 hygd_test_image_auc,0.959,0.9591,PASS
+Table 9,hygd_r50 hygd_test_patient_auc,0.978,0.9781,PASS
+Table 9,hygd_r50 origa_auc,0.452,0.4519,PASS
+Table 9,hygd_r50 papila_auc,0.507,0.5066,PASS
+Table 9,retfound few-shot AUC 20%,0.756,0.7564,PASS
+Table 9,retfound few-shot AUC 35%,0.751,0.751,PASS
+Table 9,retfound few-shot AUC 50%,0.838,0.838,PASS
+Table 9,imagenet_r50 few-shot AUC 20%,0.692,0.6924,PASS
+Table 9,imagenet_r50 few-shot AUC 35%,0.691,0.691,PASS
+Table 9,imagenet_r50 few-shot AUC 50%,0.713,0.7132,PASS
+Table 9,hygd_r50 few-shot AUC 20%,0.714,0.7145,PASS
+Table 9,hygd_r50 few-shot AUC 35%,0.742,0.7417,PASS
+Table 9,hygd_r50 few-shot AUC 50%,0.765,0.7651,PASS
+Sec 4.7,retfound_minus_imagenet_r50 mean dAUC,0.083,0.083,PASS
+Sec 4.7,retfound_minus_hygd_r50 mean dAUC,0.041,0.0414,PASS
+Sec 4.7,hygd_r50_minus_imagenet_r50 mean dAUC,0.042,0.0416,PASS

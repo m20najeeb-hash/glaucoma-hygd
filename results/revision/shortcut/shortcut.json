@@ -1,0 +1,155 @@
+{
+  "n_images": 747,
+  "features": [
+    "width",
+    "file_kb",
+    "quality",
+    "mean_r",
+    "mean_g",
+    "mean_b",
+    "sd_g",
+    "sharpness",
+    "fov_fill"
+  ],
+  "single_feature_auc": {
+    "width": 0.7087903018743351,
+    "file_kb": 0.36382643142720905,
+    "quality": 0.45392106517991415,
+    "mean_r": 0.4476763378938488,
+    "mean_g": 0.47481018229835303,
+    "mean_b": 0.5345339837875509,
+    "sd_g": 0.6022172908337307,
+    "sharpness": 0.2612240032278179,
+    "fov_fill": 0.7414031838022229
+  },
+  "grouped_cv_auc": {
+    "all_features": {
+      "mean": 0.9609745809338663,
+      "sd": 0.0018720309604563638,
+      "features": [
+        "width",
+        "file_kb",
+        "quality",
+        "mean_r",
+        "mean_g",
+        "mean_b",
+        "sd_g",
+        "sharpness",
+        "fov_fill"
+      ]
+    },
+    "all_except_width": {
+      "mean": 0.8922789128122364,
+      "sd": 0.0012660392797982764,
+      "features": [
+        "file_kb",
+        "quality",
+        "mean_r",
+        "mean_g",
+        "mean_b",
+        "sd_g",
+        "sharpness",
+        "fov_fill"
+      ]
+    },
+    "width_only": {
+      "mean": 0.7065794299966989,
+      "sd": 0.000943932471588562,
+      "features": [
+        "width"
+      ]
+    },
+    "quality_only": {
+      "mean": 0.5389979092543007,
+      "sd": 0.007599059992720488,
+      "features": [
+        "quality"
+      ]
+    }
+  },
+  "test_acquisition_model": {
+    "auc_acquisition_only": 0.9656954887218046,
+    "auc_ensemble": 0.975563909774436,
+    "delong_p": 0.608847319126792,
+    "n_test_images": 150,
+    "spearman_acq_vs_ensemble": 0.5705978043468599,
+    "lr_chi2_ensemble_added_to_acq": 44.059314021219436,
+    "lr_p_ensemble_added_to_acq": 3.185743568185751e-11,
+    "lr_chi2_acq_added_to_ensemble": 21.115906303068783,
+    "lr_p_acq_added_to_ensemble": 4.3232463231913015e-06
+  },
+  "within_stratum_auc": {
+    "strata": "width bucket x quality tertile",
+    "auc": 0.9769452449567724,
+    "n_pos_neg_pairs": 694,
+    "permutation_p": 0.0004997501249375312,
+    "overall_auc": 0.9755639097744361
+  },
+  "bucket_1850": {
+    "n": 90,
+    "gon_pos_pct": 60.0,
+    "auc": 0.9665637860082303,
+    "permutation_p": 0.0004997501249375312,
+    "accuracy": 0.9444444444444444,
+    "sensitivity": 1.0,
+    "specificity": 0.8611111111111112,
+    "balanced_accuracy": 0.9305555555555556
+  },
+  "seed2024_without_largest_patient": {
+    "patient": 150,
+    "n_images_removed": 14,
+    "label_of_removed_patient": 1,
+    "image_all": {
+      "auc": 0.8988095238095238,
+      "accuracy": 0.8975903614457831,
+      "sensitivity": 0.9444444444444444,
+      "specificity": 0.75,
+      "balanced_accuracy": 0.8472222222222222,
+      "mcc": 0.7136036437637852,
+      "tn": 30,
+      "fp": 10,
+      "fn": 7,
+      "tp": 119,
+      "threshold": 0.47646208107471466
+    },
+    "image_without": {
+      "auc": 0.8935267857142858,
+      "accuracy": 0.8881578947368421,
+      "sensitivity": 0.9375,
+      "specificity": 0.75,
+      "balanced_accuracy": 0.84375,
+      "mcc": 0.7054429982194028,
+      "tn": 30,
+      "fp": 10,
+      "fn": 7,
+      "tp": 105,
+      "threshold": 0.47646208107471466
+    },
+    "patient_all": {
+      "auc": 0.9343629343629344,
+      "accuracy": 0.8793103448275862,
+      "sensitivity": 0.918918918918919,
+      "specificity": 0.8095238095238095,
+      "balanced_accuracy": 0.8642213642213643,
+      "mcc": 0.736544728604434,
+      "tn": 17,
+      "fp": 4,
+      "fn": 3,
+      "tp": 34,
+      "threshold": 0.47137708961963654
+    },
+    "patient_without": {
+      "auc": 0.933862433862434,
+      "accuracy": 0.8771929824561403,
+      "sensitivity": 0.9166666666666666,
+      "specificity": 0.8095238095238095,
+      "balanced_accuracy": 0.8630952380952381,
+      "mcc": 0.7339992004456315,
+      "tn": 17,
+      "fp": 4,
+      "fn": 3,
+      "tp": 33,
+      "threshold": 0.47137708961963654
+    }
+  }
+}

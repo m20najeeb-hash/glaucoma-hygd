@@ -1,0 +1,44 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261109075244
+Username: DESKTOP-4QLRUID\legion
+RunAs User: DESKTOP-4QLRUID\legion
+Configuration Name: 
+Machine: DESKTOP-4QLRUID (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -noexit -command try { . "c:\Users\legion\AppData\Local\Programs\Microsoft VS Code\c4453f8ea4\resources\app\out\vs\workbench\contrib\terminal\common\scripts\shellIntegration.ps1" } catch {}
+Process ID: 29440
+PSVersion: 5.1.26100.9711
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9711
+BuildVersion: 10.0.26100.9711
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+
+=== 13 duplicate screen ===
+seed 123: 2590 near-duplicate pairs cross dev/test (2590 cross-patient)
+   test image AUC 0.9708 -> 1.0000 after removing 124 images
+seed 2024: 2428 near-duplicate pairs cross dev/test (2428 cross-patient)
+   test image AUC 0.8988 -> 0.7721 after removing 141 images
+Saved -> E:\pd_project\glaucoma-hygd\results\revision\duplicates
+
+=== 15 calibration and uncertainty extras ===
+
+
+=== 16 acquisition-shortcut analysis ===
+
+
+=== 17 PAPILA expert-contour CDR ===
+
+
+=== 14 ImageNet-start few-shot baseline (1-2 h) ===
+
+PS>TerminatingError(): "The pipeline has been stopped."
+>> TerminatingError(): "The pipeline has been stopped."
+>> TerminatingError(): "The pipeline has been stopped."
+**********************
+Windows PowerShell transcript end
+End time: 20261109123459
+**********************

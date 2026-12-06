@@ -1,0 +1,105 @@
+{
+  "cam_model": "resnet50_fold0",
+  "val_auc": 0.998606757227447,
+  "threshold": 0.4341089129447937,
+  "images": [
+    {
+      "category": "TP",
+      "image": "186_0.jpg",
+      "patient": 186,
+      "ensemble_prob": 0.7930062651634217,
+      "stem": "TP_186_0"
+    },
+    {
+      "category": "TP",
+      "image": "151_2.jpg",
+      "patient": 151,
+      "ensemble_prob": 0.7923159301280975,
+      "stem": "TP_151_2"
+    },
+    {
+      "category": "TP",
+      "image": "186_1.jpg",
+      "patient": 186,
+      "ensemble_prob": 0.7918633699417115,
+      "stem": "TP_186_1"
+    },
+    {
+      "category": "TP",
+      "image": "157_2.jpg",
+      "patient": 157,
+      "ensemble_prob": 0.7876738429069519,
+      "stem": "TP_157_2"
+    },
+    {
+      "category": "TN",
+      "image": "275_2.jpg",
+      "patient": 275,
+      "ensemble_prob": 0.1709913901984691,
+      "stem": "TN_275_2"
+    },
+    {
+      "category": "TN",
+      "image": "282_1.jpg",
+      "patient": 282,
+      "ensemble_prob": 0.1788419499993324,
+      "stem": "TN_282_1"
+    },
+    {
+      "category": "TN",
+      "image": "267_0.jpg",
+      "patient": 267,
+      "ensemble_prob": 0.1841969296336174,
+      "stem": "TN_267_0"
+    },
+    {
+      "category": "TN",
+      "image": "230_0.jpg",
+      "patient": 230,
+      "ensemble_prob": 0.1944278053939342,
+      "stem": "TN_230_0"
+    },
+    {
+      "category": "FP",
+      "image": "218_0.jpg",
+      "patient": 218,
+      "ensemble_prob": 0.6984898388385773,
+      "stem": "FP_218_0"
+    },
+    {
+      "category": "FP",
+      "image": "275_0.jpg",
+      "patient": 275,
+      "ensemble_prob": 0.6188573896884918,
+      "stem": "FP_275_0"
+    },
+    {
+      "category": "FP",
+      "image": "275_1.jpg",
+      "patient": 275,
+      "ensemble_prob": 0.5963858425617218,
+      "stem": "FP_275_1"
+    },
+    {
+      "category": "FP",
+      "image": "238_0.jpg",
+      "patient": 238,
+      "ensemble_prob": 0.5510714292526245,
+      "stem": "FP_238_0"
+    },
+    {
+      "category": "FP",
+      "image": "281_1.jpg",
+      "patient": 281,
+      "ensemble_prob": 0.4469887942075729,
+      "stem": "FP_281_1"
+    },
+    {
+      "category": "FN",
+      "image": "99_5.jpg",
+      "patient": 99,
+      "ensemble_prob": 0.3823771864175797,
+      "stem": "FN_99_5"
+    }
+  ]
+}

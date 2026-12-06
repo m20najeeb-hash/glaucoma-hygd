@@ -1,0 +1,16 @@
+Dev (OOF) image-level (threshold=0.4341)
+
+AUC: 0.9535 (95% CI 0.9308-0.9722)
+Accuracy: 0.9246 (95% CI 0.9028-0.9448)
+Sensitivity: 0.9518 (Wilson 95% CI 0.9275-0.9683)
+Specificity: 0.8509 (Wilson 95% CI 0.7878-0.8977)
+MCC: 0.8076
+
+              precision    recall  f1-score   support
+
+        GON-     0.8671    0.8509    0.8589       161
+        GON+     0.9453    0.9518    0.9486       436
+
+    accuracy                         0.9246       597
+   macro avg     0.9062    0.9014    0.9038       597
+weighted avg     0.9242    0.9246    0.9244       597
